@@ -1,0 +1,301 @@
+About CSE
+The Department of Computer Science and Engineering was established in 2007 with an intake of 60 for Under Graduate Program, enhanced to 120 in 2010-11,enhanced to 180 in 2011-12, enhanced to 300 in 2012 and then to 420 in 2014.
+
+Department is equipped with dedicated and experienced faculty who continuously upgrade their skills under the guidance of the founder Director Neil Gogte, who is one of the stalwarts in Computer Science & Engineering. The department highly encourages Industry Institute Interaction to bridge the gap between Industry and the Institute by fulfilling their expectations in conduction of various workshops for students on latest emerging trends and technologies, which makes the students to explore and undertake challenging tasks confidently. The department has collaboration with reputed Organizations to explore, build, develop and enhance technical skills in trending technologies among faculty and students.
+
+Every year most of the students of CSE Department are placed through campus recruitments in top most software companies like Amazon, Microsoft, SAP Labs, Adobe, Salesforce, Google, Darwin Box, Virtusa, and other reputed organizations. The department has required number of fully equipped and furnished computer labs which facilitates the students to have their active participation and concentration. The department has CSI Institutional Membership for with students & faculty as members. The CSI student Chapter regularly organizes various technical events and workshops in current technologies for the enhancement of student knowledge. The department is also aiming to introduce Masters and Doctoral research programs.
+
+Courses Offered
+S.No.	Name of the Degree	Name of the Course	Total Intake	Management Seats/NRI Seats	Convenor seats
+1	B.Tech	Computer Science & Engineering (CSE)	420	126	294
+Vision of the Department
+To be among the region's premier teaching and research Computer Science and Engineering departments producing globally competent and socially responsible graduates in the most conducive academic environment.
+
+Mission of the Department
+To provide faculty with state of the art facilities for continuous professional development and research, both in foundational aspects and of relevance to emerging computing trends.
+
+To impart skills that transform students to develop technical solutions for societal needs and inculcate entrepreneurial talents.
+
+To inculcate an ability in students to pursue the advancement of knowledge in various specializations of Computer Science and Engineering and make them industry-ready.
+
+To engage in collaborative research with academia and industry and generate adequate resources for research activities for seamless transfer of knowledge resulting in sponsored projects and consultancy.
+
+To cultivate responsibility through sharing of knowledge and innovative computing solutions that benefit the society-at-large.
+
+To collaborate with academia, industry and community to set high standards in academic excellence and in fulfilling societal responsibilities.
+
+Program Educational Objectives (PEOs)
+Graduates will have successful careers in computer related engineering fields or will be able to successfully pursue advanced higher education degrees.
+
+Graduates will try and provide solutions to challenging problems in their profession by applying computer engineering principles.
+
+Graduates will engage in life-long learning and professional development by rapidly adapting changing work environment.
+
+Graduates will communicate effectively, work collaboratively and exhibit high levels of professionalism and ethical responsibility.
+
+Programme Outcomes (POs)
+Engineering Knowledge: Apply the knowledge of mathematics, science, engineering fundamentals, and an engineering specialization to the solution of complex engineering problems.
+
+Problem Analysis:Identify, formulate, review research literature, and analyze complex engineering problems reaching substantiated conclusions using first principles of mathematics, natural sciences, and engineering sciences.
+
+Design/Development of solutions: Design solutions for complex engineering problems and design system components or processes that meet the specified needs with appropriate consideration for the public health and safety, and the cultural, societal, and environmental considerations.
+
+Conduct Investigations of Complex problems: Use research-based knowledge and research methods including design of experiments, analysis and interpretation of data, and synthesis of the information to provide valid conclusions.
+
+Modern Tool Usage: Create, select, and apply appropriate techniques, resources, and modern engineering and IT tools including prediction and modelling to complex engineering activities with an understanding of the limitations.
+
+The Engineer and Society:Apply reasoning informed by the contextual knowledge to assess societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to the professional engineering practice.
+
+Environment and Sustainability:Understand the impact of the professional engineering solutions in societal and environmental contexts, and demonstrate the knowledge of, and need for sustainable development.
+
+Ethics: Apply ethical principles and commit to professional ethics and responsibilities and norms of the engineering practice.
+
+Individual and Team Work: Function effectively as an individual, and as a member or leader in diverse teams, and in multidisciplinary settings.
+
+Communication: Communicate effectively on complex engineering activities with the engineering community and with society at large, such as, being able to comprehend and write effective reports and design documentation, make effective presentations, and give and receive clear instructions.
+
+Project Management and Finance: Demonstrate knowledge and understanding of the engineering and management principles and apply these to one’s own work, as a member and leader in a team, to manage projects and in multidisciplinary environments.
+
+Life-Long Learning: Recognize the need for, and have the preparation and ability to engage in independent and life-long learning in the broadest context of technological change.
+
+List of Program Specific Outcome's (PSO's)
+An ability to analyze the common business functions to design and develop appropriate Computer Science solutions for social upliftments.
+
+Shall have expertise on the evolving technologies like Python, Machine Learning, Deep Learning, Internet of Things (IOT), Data Science, Full stack development, Social Networks, Cyber Security, Big Data, Mobile Apps, CRM, ERP eetc.
+
+Faculty CSE
+S.No	Name of The Faculty	Designation	Qualification
+1	
+DR. V.ARUNA
+HOD	Ph.D
+2	
+MS. RUPA DEVI T
+INCHARGE HOD(II YEAR)	M.Tech (Ph.D)
+3	
+MS. PRIYANKA SAXENA
+INCHARGE HOD(III YEAR)	M.Tech (Ph.D)
+4	
+MR PARA UPENDAR
+INCHARGE HOD(IV YEAR)	M.Tech (Ph.D)
+5	
+DR. UDAI KUMAR KUDIKYALA
+PROFESSOR	Ph.D
+6	
+DR. J SREEDHAR
+PROFESSOR	Ph.D
+7	
+MR. C SREERAM PRABHU
+PROFESSOR	M.Tech (Ph.D)
+8	
+DR. AJEET KUMAR JAIN
+PROFESSOR	Ph.D
+9	
+DR J V S SRINIVAS
+PROFESSOR	Ph.D
+10	
+MR. ASHOK SHARMA
+PROFESSOR	M.Tech
+11	
+DR. PADAMAJA SAVARAM
+PROFESSOR	Ph.D
+12	
+DR. G.V.N.K.V.SUBBA RAO
+ASSOCIATE PROFESSOR	Ph.D
+13	
+DR. KIRANMAI BEJJAM
+ASSOCIATE PROFESSOR	Ph.D
+14	
+DR. JYOSHNA BEJJAM
+ASSOCIATE PROFESSOR	Ph.D
+15	
+DR. ANTONY S.J.S
+ASSOCIATE PROFESSOR	Ph.D
+16	
+DR. SHAILAJA MADUPATHI
+ASSOCIATE PROFESSOR	Ph.D
+17	
+DR. SUNIL KUMAR THOTA
+ASSOCIATE PROFESSOR	Ph.D
+18	
+DR. V SREENIVASULU
+ASSOCIATE PROFESSOR	Ph.D
+19	
+DR. M. ANURADHA
+ASSOCIATE PROFESSOR	Ph.D
+20	
+ DR. JUHI JUWAIRIYYAH
+ASSOCIATE PROFESSOR	Ph.D
+21	
+DR. D KISHORE BABU
+ASSOCIATE PROFESSOR	Ph.D
+22	
+DR. CH. RATHAN KUMAR
+ASSOCIATE PROFESSOR	Ph.D
+23	
+MS. SIRISHA K L S
+ASSOCIATE PROFESSOR	M.Tech
+24	
+MR. MARINGANTI SESHU KUMAR
+ASSOCIATE PROFESSOR	M.Tech
+25	
+DR. PATWARI PRASAD RAO
+ASSISTANT PROFESSOR	Ph.D
+26	
+MS. SAVITHA RAMESH
+ASSISTANT PROFESSOR	M.Tech
+27	
+MS. M KOMALA
+ASSISTANT PROFESSOR	M.Tech
+28	
+MR. BHUKYA SRINU
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+29	
+MR. GNANESH AGGADI
+ASSISTANT PROFESSOR	M.Tech
+30	
+MR. D. CHAMPLA
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+31	
+MR. MADDURI NARSIMLU
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+32	
+MR. ALK BILAHARI
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+33	
+MR. APPIREDDY V. NAGIREDDY
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+34	
+MS. SWAPNA BANDARI
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+35	
+MS. PRABHAVATHI DEVI
+ASSISTANT PROFESSOR	M.Tech
+36	
+MR. G. KRISHNA SUBRAMANYAM
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+37	
+MR. SATYANARAYANA BUKKA
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+38	
+MS. NAGA SREE SUMA GEDDAM
+ASSISTANT PROFESSOR	M.Tech
+39	
+MR. KARANJI RAJESH KUMAR
+ASSISTANT PROFESSOR	M.Tech
+40	
+MR. CHALLA SUNDEEP BABU
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+41	
+MS. ARSHIYA BEGUM
+ASSISTANT PROFESSOR	M.Tech
+42	
+MS. S. ARCHANA REDDY
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+43	
+MS. K JAMUNA RANI
+ASSISTANT PROFESSOR	M.Tech
+44	
+MS. NIKHAT FATIMA
+ASSISTANT PROFESSOR	M.Tech
+45	
+MR. B MADHUKAR
+ASSISTANT PROFESSOR	M.Tech
+46	
+MR. T CHARAN SINGH
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+47	
+MR. M SHANKAR
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+48	
+MR. KIRAN KUMAR M
+ASSISTANT PROFESSOR	M.Tech
+49	
+MR. V RAMESH
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+50	
+MR. CH. KUMARASWAMY
+ASSISTANT PROFESSOR	M.Tech
+51	
+MR. NAKKA MAISAIAH
+ASSISTANT PROFESSOR	M.Tech
+52	
+MR. PARVATHAM NIRANJAN KUMAR
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+53	
+MS. HALEEMA BUSHRA
+ASSISTANT PROFESSOR	M.Tech
+54	
+MR. G.SURESH
+ASSISTANT PROFESSOR	M.Tech
+55	
+MS. MASARATH SABA
+ASSISTANT PROFESSOR	M.Tech
+56	
+MS. MADHURIKA BUDARAJU
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+57	
+MS. NASREEN SULTANA
+ASSISTANT PROFESSOR	M.Tech
+58	
+MS. ATHAR FATIMA
+ASSISTANT PROFESSOR	M.Tech
+59	
+MS. K PRIYANKA
+ASSISTANT PROFESSOR	M.Tech
+60	
+MS. B. ARTI
+ASSISTANT PROFESSOR	M.Tech
+61	
+MS. YASASWINI
+ASSISTANT PROFESSOR	M.Tech
+62	
+MS. N PARIMALA
+ASSISTANT PROFESSOR	M.Tech
+63	
+MR. BHANU MAHESH
+ASSISTANT PROFESSOR	M.Tech
+64	
+MR. NARENDRA RAVULA
+ASSISTANT PROFESSOR	M.Tech
+65	
+MR. A RANJITH KUMAR
+ASSISTANT PROFESSOR	M.Tech
+66	
+MR. M. RAJESH
+ASSISTANT PROFESSOR	M.Tech
+67	
+MR. SHAILESH
+ASSISTANT PROFESSOR	M.Tech (Ph.D)
+68	
+DR. SESHA CHARYULU
+ASSISTANT PROFESSOR	Ph.D
+69	
+MR. P KIRAN KUMAR
+ASSISTANT PROFESSOR	M.Tech
+70	
+MS. A GOWTHAMI
+ASSISTANT PROFESSOR	M.Tech
+71	
+MS. NIKITHA M
+ASSISTANT PROFESSOR	M.Tech
+72	
+MS. HIMABINDU S
+ASSISTANT PROFESSOR	M.Tech
+73	
+MR. RAKESHREDDY GURRALA
+ASSISTANT PROFESSOR	M.Tech
+74	
+MS. SPOORTHY C HUNDEKAR
+ASSISTANT PROFESSOR	M.Tech
+75	
+MS. H MEENAL
+ASSISTANT PROFESSOR	M.Tech
+76	
+MR. E SRINATH
+ASSISTANT PROFESSOR	M.Tech
+KMIT is pleased to announce that the Executive Committee of NAAC, on the recommendation of appointed Peer Team accredited the institute at Grade A. NAAC stands for National Assessment and Accreditation Council (NAAC); it is an autonomous government body that assesses and accredits higher education institutions in India.
+
+You can find more about NAAC here - http://www.naac.gov.in/ .
+
+To view KMIT’s NAAC certificate, click below.
+

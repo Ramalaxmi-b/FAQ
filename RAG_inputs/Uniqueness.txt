@@ -1,0 +1,21 @@
+Tessellator-
+Tessellator is KMIT’s learning management system. It is customized version of Moodle, an open source learning management system provided by Google. We at KMIT have customized it as per our needs and have been using it on multiple networks. It provides an option of 2 different modules. After each programming class, students are required to take a quiz which is a collection of multiple choice questions. Once they submit the quiz, they are presented with a form where they have guidelines to write code( program Eg: JAVA, C) pertaining to the class held. There are usually three programs given to the students as a part of the test. If the student is a slow learner, he/ she might be able to work on a single program. The fast learners may go to the 3rd program. Google’s platform Moodle by itself doesn’t have the code compilation technique but we at KMIT have extended its capabilities to suffice our needs and have added code compilation techniques for JAVA, C and few other programming languages.
+
+Learning Management System-
+Sanjaya-
+Sanjaya is an Android App built to give parents all the details that they need to about their ward’s progress at KMIT. From Sanjaya App parents can not only check the attendance, time-table, performance, events and results, but also look at the class room. The live-class room feature in Sanjaya App has been a big hit among parents. From Sanjaya one can also check as to how their ward has been rated for discipline. Parents also receive notifications from KMIT, in cases like class cancellations. Parents can also contact KMIT directly using the ‘Contact KMIT’ feature.
+
+TeleUniv-
+TeleUniv is a Technological Leveraging platform which is engaging and immersive at its best. It replaces the traditional method of teaching and revolutionizes the digital space by providing a unique interactive mode of delivery. 
+
+Vision :
+To reduce the productivity and employ ability skills gap in India through a dynamic and Interactive digital process. 
+
+Mission :
+To innovate and create differentiating factors, for an all-inclusive learning experience with live Cloud based Labs providing instant assessment. 
+
+The Seeding :
+The seeds of curiosity took a path less trodden and creativity took form of a focused idea -- A Digital University. Solutions to the problems of brick and mortar method of teaching were long awaited. A conscious journey towards seeking information and making efforts to improve methods of imparting knowledge began. Bloated ideas were in abundance. However the need of the hour was depth in content and practical work several rounds of brain storming translated into a verified, realistic and useful platform, The TeleUniv.
+
+KMIT TV-
+500 Hours of recorded content ranging from academic to industry related courses is available for usage on KMITTV. Students can listen to any session any number of times till he/she is confident about that concept. It has Videos of live class room lectures. One can learn from subject matter experts. What more, it is Free and has Unlimited access!

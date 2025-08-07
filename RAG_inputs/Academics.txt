@@ -1,0 +1,348 @@
+Regulations
+The departments of the KMIT are responsible for the academic activities which include Teaching, Research and Industrial Consultancy. The courses of study are organized on semester basis. The medium of instruction is English.
+
+Students are evaluated on a continuous basis each academic year which consists of two semesters with each semester providing a minimum of seventeen weeks of instructions. Evaluation comprises of Continuous Internal Evaluation(CIE) ans Semester End Examination (SEE). The rigours of academic study at each level are balanced with a number of other related activities which include co-curricular activities.
+
+Special lectures on varied topic of academic relevance are held under the Extra Mural Lecture series. A number of conferences, symposia and workshops are organized by the faculty which attract participation from scholars from all corners of India and abroad Guest lectures and industrial visits complement classroom interactions.
+
+The academic atmosphere at the Institute is a rare blend of modern day technical skills and the traditional emphasis on imparting knowledge. All the academic activities at institute are monitored by Dean Academic Affairs and can be viewed through the academic calendar, time tables of individual programmes, examination schedules and yearly college diary.
+Academic Regulations of B.Tech Program:
+S.No	Academic Regulations	                       Regulation
+1	B.Tech KR23 Academic Regulations (Autonomous)  KR23
+2	B.Tech KR21 Academic Regulations (Autonomous)  KR21
+3	B.Tech KR20 Academic Regulations (Autonomous)  KR20
+4	B.Tech R18 Academic Regulations                R18
+5	B.Tech R16 Academic Regulations                R16
+6	B.Tech R15 Academic Regulations                R15
+7	B.Tech R13 Academic Regulations                R13
+Academic Year wise Regulations
+S.No	Academic Year	I Year	 II Year   III Year	IV Year
+1	2023-24	        KR23	 KR21	    KR21	KR20
+2	2022-23	        KR21	 KR21	    KR20	R18
+3	2021-22	        KR21	 KR20	    R18	        R18
+4	2020-21  	KR20	 R18	    R18	        R16
+5	2019-20 	R18	 R18	    R16	        R16
+6	2018-19	        R18	 R16	    R16	        R15
+7	2017-18	        R16	 R16	    R15	        R13
+
+Value Added Services
+All Add-on programs under Finishing School, Trishul and SONET (School of New and Emerging Technologies) are provided free of cost to students. Selection of students for various programs is based on their performance in the written test and their performance in previous academic year.
+
+Bridge courses like Basic Communication skills, Scratch Programming and Vocational training programs are compulsory for all I year students. I year students have to opt any two of the vocational training programs. These are in addition to regular University courses and provided free of cost.
+
+The coaching for Cambridge English’s Business English Certificates is provided free of cost. Registration is on a first come first serve basis.
+
+It is to be noted that all these courses are taught by faculty that have expertise in these areas. The management also invests in CPD (Continued Professional Development) of these faculty to ensure that they’re up-to-date with the latest happenings in the field. This, the management believes, will only benefit the students.
+
+BEC
+Cambridge English Business Certificates :
+To survive in today’s highly competitive world, it has become imperative for graduates have certain edge. Recognizing the importance of this, and the fact that communication skills play a major role in recruitments, KMIT kick-started the BEC programme in 2011 and it is now one of the most popular courses offered outside regular curriculum which students opt for. At present, the college offers coaching for the Preliminary and Vantage levels.
+
+Course Structure:
+Students are given the opportunity to register for the exam twice a year – March & September. Coaching starts two months prior to the test date.
+
+The coaching for BEC – Preliminary and BEC- Vantage at Keshav Memorial Institute of Technology, is not just aimed at helping students perform well in the exam, but also to help them gain an understanding of the concepts covered in order that they can use them later on, when they begin their careers.
+
+* The coaching for this certification is provided to students free of cost.
+
+Faculty Profile :
+The BEC course is lead by Shweta Paropkari, a certTESOL qualified trainer with an MA in English. Ms Paropkari has been working exclusively with Engineering students for the past seven years. She brings along with her a corporate experience having worked with Deloitte India Private Services prior to becoming a dedicated language trainer. She is also a certified BEC and IELTS trainer, a presenter for Cambridge English and a holder of several awards from Cambridge English, British Council and IATEFL BESIG.
+
+SONET
+SONET stands for School Of New & Emerging Technologies. Under this programme the following courses are offered:
+Bio medical imaging
+This course provides the concepts of various Images processing techniques for Biomedical Images, Machine Learning approach for Bio-Medical Images Processing followed by computational implementation of those techniques using Python Programming Language.
+Lead faculty	Assisting faculty
+Dr.Devika Rubi	Swetha Merugu
+Awards or Achievements
+70 Students trained
+0 students got internship for BIRAC-Funded Project
+
+Blockchain architecture design and use cases
+The widespread popularity of digital cryptocurrencies has led the foundation of Blockchain, which is fundamentally a public digital ledger to share information in a trustworthy and secure way. The concept and applications of Blockchain have now spread from cryptocurrencies to various other domains, including business process management, smart contracts, IoT and so on. This course targets to cover both the conceptual as well as application aspects of Blockchain. This includes the fundamental design and architectural primitives of Blockchain, the system and the security aspects, along with various use cases from different application domains.
+Lead faculty	Assisting faculty
+Sireesha Puppala	Shanker Macha
+** The training was conducted for 2nd and 3rd year students who were from CSE and IT departments.
+
+S.No	Semester	Department	Students Trained
+1	2019- Sem1	CSE	36
+2	2019- Sem1	IT	6
+3	2019- Sem2	CSE	41
+4	2019- Sem2	IT	9
+Total	92
+Total Certified	62
+
+CyberSecurity-Ethical Hacking
+Ethical hacking is a subject that has become very important in the present-day context, and can help individuals and organizations to adopt safe practices and usage of their IT infrastructure. Starting from the basic topics like networking, network security and cryptography, the course covers various attacks and vulnerabilities and ways to secure them with hands-on demonstrations that will be helpful to students.
+Lead faculty	Assisting faculty
+Srikanth Reddy	A V Nagireddy
+
+Full Stack Web Development
+Front end web development, with server-side support, for implementing a multi-platform solution using HTML5, Bootstrap, NodeJs, Angular
+Lead faculty
+Pooja Godse & Sireesha Puppala
+
+IOS with Objective C
+Objective-C is the best choice for developers who want to develop iOS and OS X apps. Get the tools needed, learn the structure of Objective-C, and get your first code up and running. Course walks you through the Foundation framework, a collection of prewritten code that makes the coding process easier; shows you how to design and build your own classes; and provides memory management techniques—the key to efficient programming. Plus, learn how to make your way around Xcode 11, the app to write, test, and debug Objective-C.
+Lead faculty	Assisting faculty
+T Srikanth Reddy	A V Nagireddy
+
+Introduction to Parallel Programming in Open ML
+This course focuses on the shared memory programming paradigm. It covers concepts & programming principles involved in developing scalable parallel applications. Assignments focus on writing scalable programs for multi-core architectures using OpenMP and C. This is an introductory course in shared memory parallel programming suitable for computer science as well as non-computer science students working on parallel/HPC applications and interested in parallel programming. The training was conducted for 52 2rd year students who were from CSE and IT departments and 30 got certified.
+Lead faculty	Assisting faculty
+Pooja Godse	Sudhakar
+
+IOT-
+IoT is an Internet technology connecting devices, machines and tools to the internet by means of wireless technologies like bluetooth, wifi. Students get to work with various sensors and actuators and develop mobile applications using MIT app inventor and finally establish communication between the devices using Firebase cloud service.
+Lead faculty
+Fatima
+
+Machine Learning-
+Machine Learning
+This course starts with advanced concepts of python like Numpy, Pandas, Matplotlib and forwarded to Machine learning algorithms such as Linear Regression for predictions, Classification with Logistic Regression. It also covers the advanced concepts Decision Trees, Random Forest and Support Vector Machines(SVM).
+Lead faculty	Assisting faculty
+M Narsimlu & Ajeet Jain	Swetha Merugu
+Awards or Achievements
+37 students got NPTEL certified
+
+Machine Learning NPTEL
+With the increased availability of data from varied sources there has been increasing attention paid to the various data driven disciplines such as analytics and machine learning. This course introduces some of the basic concepts of machine learning from a mathematical motivated perspective and covers different learning paradigms and some of the more popular algorithms and architectures used in each of these paradigms.
+Lead faculty	Assisting faculty
+Balarama Murthy & Ajeet Jain	Swetha Merugu
+Awards or Achievements
+> 97 % Passed the NPTEL exam
+
+Mean Stack Web Development-
+MEAN stack course is a collection of JavaScript based technologies used to develop web applications. MEAN is an acronym for MongoDB, ExpressJS, AngularJS and Node.
+Lead faculty
+T Srikanth Reddy & Sireesha Puppala
+
+Python Programming-
+Python is one of the top 10 popular programming languages. It is a general purpose and high level programming language. Python is used for developing desktop GUI applications, websites and web applications. Python, as a high level programming language, allows you to focus on core functionality of the application by taking care of common programming tasks. The simple syntax rules of the programming language further makes it easier for you to keep the code base readable and application maintainable.
+Lead faculty	Assisting faculty
+Pooja Godse & M Narsimlu	Sudhakar
+
+Python Data Science-
+Python is one of the top 10 popular programming languages. It is a general purpose and high level programming language. Python is used for developing desktop GUI applications, websites and web applications. Python, as a high level programming language, allows you to focus on core functionality of the application by taking care of common programming tasks. The simple syntax rules of the programming language further makes it easier for you to keep the code base readable and application maintainable.
+Lead faculty	Assisting faculty
+Pooja Godse & M Narsimlu	Sudhakar
+
+Social Networks-
+he world has become highly interconnected and hence more complex than ever before. We are surrounded by a multitude of networks in our daily life, for example, friendship networks, online social networks, world wide web, road networks etc. All these networks are today available online in the form of graphs which hold a whole lot of hidden information. They encompass surprising secrets which have been time and again revealed with the help of tools like graph theory, sociology, game theory etc. The study of these graphs and revelation of their properties with these tools have been termed as Social Network Analysis. The no. of students trained in this certification was 51.
+Lead faculty	Assisting faculty
+Pooja Godse	Sudhakar
+
+Finishing School-
+About Finishing School-
+About:
+With the sole objective of producing industry ready engineering students, KMIT instituted a comprehensive Finishing School program for its Final year students. It is our belief that this program will go a long way in bridging the industry-academia. The Finishing School is run concurrently with the B.Tech course, unlike other Finishing schools which are offered after the completion of B.Tech.
+
+Modality:
+The Finishing School program consists of two semesters. The first semester of the Finishing School runs concurrently with the third year second semester of JNTUH while the second semester runs concurrently with the fourth year, first semester. A student has the choice to opt for various tracks offered.
+
+Syllabus:
+Foundation Track: C, C++, Core and Advanced Java, RDBMS, OS fundamentals.
+
+Aptitude Skills: Quantitative Techniques, Verbal Ability, Reasoning, Puzzles, General Knowledge, Group Discussion: General Interest, Creative topics, Education, Social Topics etc., ELearning: Video Sessions are available online, enabling concept revision.
+
+Soft Skills: Resume Writing, Interview Preparation, Business Dressing, Personality Development, Time Management, and others (per industry requirement)
+
+Customized Workforce Development:
+Normally Companies visit the Campus in the fourth year, first semester and select candidates. These Companies provide us with a desired skill set of technologies to be imparted to the selected students. The desired skill set is imparted through our specialized programme called Customized Workforce Development Program (CWD). Some of these programmes conducted are given below:
+
+Virtusa: RPA (Robotic, Process Automation), Data Science, AEM, Adobe Analytics
+
+Zensar: Oracle Apps, Software Testing
+
+Persistent Systems: Salesforce
+
+Tessellator:
+KMIT uses an in-house LMS, Tessellator, to:
+
+monitor and track attendance
+
+conduct classes
+
+give and evaluate assignments
+
+have Students compile and execute programmes
+
+conduct and evaluate tests
+
+assess student performance
+
+*KMIT does not charge students anything for campus placement training
+
+Outcomes of Finishing School program, an initiative at Keshav Memorial Institute of Technology (KMIT):
+Comprehensive Skill Development:
+Students would gain a strong foundation in programming languages like Java, Python, and C++, essential for various tech roles. They would also acquire practical experience in cutting-edge technologies such as GenAI, IoT, Cyber Security, and AWS, broadening their skill set and making them more versatile in the job market.
+
+Hands-on Experience:
+Through carefully crafted programs and projects, students would get hands-on experience, enhancing their problem-solving skills and deepening their understanding of programming concepts and emerging technologies. This practical knowledge is invaluable in real-world scenarios.
+
+Preparation for In-Demand Careers:
+By focusing on in-demand technologies and providing real-world projects, the program prepares students for careers in rapidly evolving fields like artificial intelligence, cybersecurity, cloud computing, and IoT. This aligns them with current industry needs and trends, increasing their employability.
+
+Mentorship and Guidance:
+The opportunity for mentorship and guidance from experienced instructors and mentors ensures that students receive personalized support tailored to their needs. This mentorship can provide insights, advice, and networking opportunities crucial for career advancement.
+
+Access to Quality Education:
+The program's commitment to being completely free of charge ensures that deserving students, regardless of their financial background, have access to quality education and opportunities for professional growth. This commitment to inclusivity helps level the playing field and promotes diversity in the tech industry.
+
+Empowerment and Career Advancement:
+Ultimately, the program aims to empower students to achieve their career aspirations and secure their dream jobs in the tech industry. By providing a transformative educational experience, it equips students with the skills, knowledge, and confidence needed to succeed in their chosen careers and contribute meaningfully to the tech sector's growth and innovation.
+
+ 
+Finishing School Faculty-
+Finishing School Faculty Profiles
+Neil Gogte (Programme Director & Lead Faculty )
+Neil Gogte, the founder of KMIT, also conceptualized the Finishing School model. In addition to devising course structures, Mr Gogte also trains FS candidates in Java, C, RDBMS, Data structures, Algorithms, UML, SOftware engineering and any other technology as needed by the companies.
+
+Rajendra Tapadia (Lead Faculty)
+Mr Tapadia has been involved in finishing school activities of Keshav Memorial Institute of Technology, Hyderabad since May 1st, 2015. He grooms FS candidates in Java, C, RDBMS, Data structures, Algorithms, UML, SOftware engineering and any other technology as needed by the companies.
+The Team
+The following expert faculty deliver trainings under the guidance of lead faculty for the FS.
+S.No	Name	Role	Subject
+1	Mr. B Satyanarayana	Faculty & Mentor	Technical Skills
+2	Mr. G Krishna Subramanyam	Faculty & Mentor	Technical Skills
+3	Mr. T Srikanth Reddy	Faculty & Mentor	Technical Skills
+4	Mr. P Ram Mohan	Faculty	Technical Skills
+5	Mr. A V NagiReddy	Faculty	Technical Skills
+6	Mr. ALK Bilahari	Faculty	Technical Skills
+7	Mr. T Venu	Faculty	Technical Skills
+8	Mr Modepalli Srinivas	Faculty	Technical Skills
+9	Mr. T Uday Kumar	Faculty	Technical Skills
+10	Ms. M Nikitha	Faculty	Technical Skills
+11	Mr. Chaitanya Deshpande	Faculty	Aptitude
+12	Mr. C Pavan Kumar	Guest Faculty	Aptitude
+13	Ms. Shweta Paropkari	Faculty & Mentor	Verbal & Soft Skills
+
+
+Outcomes of Finishing School program, an initiative at Keshav Memorial Institute of Technology (KMIT):
+Comprehensive Skill Development:
+Students would gain a strong foundation in programming languages like Java, Python, and C++, essential for various tech roles. They would also acquire practical experience in cutting-edge technologies such as GenAI, IoT, Cyber Security, and AWS, broadening their skill set and making them more versatile in the job market.
+
+Hands-on Experience:
+Through carefully crafted programs and projects, students would get hands-on experience, enhancing their problem-solving skills and deepening their understanding of programming concepts and emerging technologies. This practical knowledge is invaluable in real-world scenarios.
+
+Preparation for In-Demand Careers:
+By focusing on in-demand technologies and providing real-world projects, the program prepares students for careers in rapidly evolving fields like artificial intelligence, cybersecurity, cloud computing, and IoT. This aligns them with current industry needs and trends, increasing their employability.
+
+Mentorship and Guidance:
+The opportunity for mentorship and guidance from experienced instructors and mentors ensures that students receive personalized support tailored to their needs. This mentorship can provide insights, advice, and networking opportunities crucial for career advancement.
+
+Access to Quality Education:
+The program's commitment to being completely free of charge ensures that deserving students, regardless of their financial background, have access to quality education and opportunities for professional growth. This commitment to inclusivity helps level the playing field and promotes diversity in the tech industry.
+
+Empowerment and Career Advancement:
+Ultimately, the program aims to empower students to achieve their career aspirations and secure their dream jobs in the tech industry. By providing a transformative educational experience, it equips students with the skills, knowledge, and confidence needed to succeed in their chosen careers and contribute meaningfully to the tech sector's growth and innovation.
+
+Outcomes of Finishing School-
+Outcomes of Finishing School program, an initiative at Keshav Memorial Institute of Technology (KMIT):
+Comprehensive Skill Development:
+Students would gain a strong foundation in programming languages like Java, Python, and C++, essential for various tech roles. They would also acquire practical experience in cutting-edge technologies such as GenAI, IoT, Cyber Security, and AWS, broadening their skill set and making them more versatile in the job market.
+
+Hands-on Experience:
+Through carefully crafted programs and projects, students would get hands-on experience, enhancing their problem-solving skills and deepening their understanding of programming concepts and emerging technologies. This practical knowledge is invaluable in real-world scenarios.
+
+Preparation for In-Demand Careers:
+By focusing on in-demand technologies and providing real-world projects, the program prepares students for careers in rapidly evolving fields like artificial intelligence, cybersecurity, cloud computing, and IoT. This aligns them with current industry needs and trends, increasing their employability.
+
+Mentorship and Guidance:
+The opportunity for mentorship and guidance from experienced instructors and mentors ensures that students receive personalized support tailored to their needs. This mentorship can provide insights, advice, and networking opportunities crucial for career advancement.
+
+Access to Quality Education:
+The program's commitment to being completely free of charge ensures that deserving students, regardless of their financial background, have access to quality education and opportunities for professional growth. This commitment to inclusivity helps level the playing field and promotes diversity in the tech industry.
+
+Empowerment and Career Advancement:
+Ultimately, the program aims to empower students to achieve their career aspirations and secure their dream jobs in the tech industry. By providing a transformative educational experience, it equips students with the skills, knowledge, and confidence needed to succeed in their chosen careers and contribute meaningfully to the tech sector's growth and innovation.
+
+Endowment Awards
+Endowment Awards-2023
+S.No	Roll Number	Name of the Student	Award Name	Award For
+1	19BD1A0436	Nelaturu Rachana	Keshava Rao Koratkar	ECE Topper
+2	19BD1A054B	Bodiga Rithwika	Vinayak Rao Vidyalankar Koratkar	CSE Topper
+3	19BD1A1049	Sanjana Naga Chebiyyam	Justice Gopal Rao Ekbote	EIE Topper
+4	19BD1A1249	Souderthi Raghavendra Prabhanjan	Narayan Rao Pawar	IT Topper
+
+Endowment Awards-2022
+S.No	Roll Number	Name of the Student	Award Name	Award For
+1	18BD1A0446	Pandiri Sahithi	Keshava Rao Koratkar	ECE Topper
+2	18BD1A052U	K Ruchitha	Vinayak Rao Vidyalankar Koratkar	CSE Topper
+3	18BD1A1054	V S S Srikar Emany	Justice Gopal Rao Ekbote	EIE Topper
+4	18BD1A1204	Bachu Bala Raju	Narayan Rao Pawar	IT Topper
+
+Endowment Awards-2021
+S.No	Roll Number	Name of the Student	Award Name	Award For
+1	17BD1A0412	Chinmanolla Gowri Priya	Keshava Rao Koratkar	ECE Topper
+2	17BD1A0599	Mungi Vyshnavi Reddy	Vinayak Rao Vidyalankar Koratkar	CSE Topper
+3	17BD1A1017	Gaddam Navitha	Justice Gopal Rao Ekbote	EIE Topper
+4	17BD1A1247	Petloju Joshna	Narayan Rao Pawar	IT Topper
+
+Endowment Awards-2020
+S.No	Roll Number	Name of the Student	Award Name	Award For
+1	16BD1A0486	Pratapa Jayaram	Keshava Rao Koratkar	ECE Topper
+2	16BD1A05CP	Uppula Swetha	Vinayak Rao Vidyalankar Koratkar	CSE Topper
+3	16BD1A1046	Vakkanthula Maanasa	Justice Gopal Rao Ekbote	EIE Topper
+4	16BD1A1232	Narra Sri Kavya Reddy	Narayan Rao Pawar	IT Topper
+
+Endowment Awards-2019
+S.No	Roll Number	Name of the Student	Award Name	Award For
+1	15BD1A0440	PERI VENKATA GAYATHR	Maharishi Dayanand Saraswati	College Topper
+2	15BD1A0440	PERI VENKATA GAYATHRI	Keshava Rao Koratkar	ECE A Topper
+3	15BD1A0485	KONGARA SANTHOSHI	Keshava Rao Koratkar	ECE B Topper
+4	15BD1A050N	S P ANUSHA	Vinayak Rao Vidyalankar Koratkar	CSE A Topper
+5	15BD1A0531	MYSORE MANASWINI	Vinayak Rao Vidyalankar Koratkar	CSE B Topper
+6	15BD1A054U	CHAMARTHI SIRISHA	Vinayak Rao Vidyalankar Koratkar	CSE C Topper
+7	15BD1A056Z	SHAIK SIMRAN	Vinayak Rao Vidyalankar Koratkar	CSE D Topper
+8	15BD1A0591	PANDALA JAHANAVI	Vinayak Rao Vidyalankar Koratkar	CSE E Topper
+9	15BD1A05AC	GOLANAKONDA SRIKANTH	Vinayak Rao Vidyalankar Koratkar	CSE F Topper
+10	15BD1A05D9	PRATHYUSHA GANGAPURAM	Vinayak Rao Vidyalankar Koratkar	CSE G Topper
+11	15BD1A1244	NAVYA TUBATI	Narayan Rao Pawar	IT Topper
+12	15BD1A1035	LIKKY NITISHA	Justice Gopal Rao Ekbote	EIE Topper
+13	15BD1A058J	MEETA KAPOOR	Smt. Jayashree Gogte	Best Girl Student
+14	15BD1A0555	EVANA LAXMI PRIYA	Dr. Pandit Rao Palnitkar	Best Outgoing Student
+15	15BD1A05DN	AZAMUDDIN ANSARI	Hari Hara Sharma	Best Orator
+
+Endowment Awards-2018
+S.No	RollNumber	Name of the Student	Award Name	Award For
+1	14BD1A1049	PRIYANKA MODANI	Maharishi Dayanand Saraswati	College Topper
+2	14BD1A0406	BACHU ABHILASH	Keshava Rao Koratkar	ECE 1st Rank
+3	14BD1A0452	S BHARAT BUSHAN	Keshava Rao Koratkar	ECE 2nd Rank
+4	14BD1A0455	TAKKELLAPATI YAMITHA SURYA	Keshava Rao Koratkar	ECE 2nd Rank
+5	14BD1A05BV	SAGAR VARMA	Vinayak Rao Vidyalankar Koratkar	CSE 1st Rank
+6	14BD1A058T	MUNJULURU VAISHNAVI	Vinayak Rao Vidyalankar Koratkar	CSE 2nd Rank
+7	14BD1A058T	MUNJULURU VAISHNAVI	Vinayak Rao Vidyalankar Koratkar	CSE 3rd Rank
+8	14BD1A1206	AMRUTHA VALLI SALIKE	Narayan Rao Pawar	IT 1st Rank
+9	14BD1A1201	A C SHREYA DEVI	Narayan Rao Pawar	IT 2nd Rank
+10	14BD1A1203	AITHA ABHISARIKA	Narayan Rao Pawar	IT 3rd Rank
+11	14BD1A1049	PRIYANKA MODANI	Justice Gopal Rao Ekbote	EIE 1st Rank
+12	14BD1A1026	KASOJU RASHMI	Justice Gopal Rao Ekbote	EIE 2nd Rank
+13	14BD1A1001	A LAXMI PRASANNA	Justice Gopal Rao Ekbote	EIE 3rd Rank
+14	14BD1A052Q	MALLAM SRIPOOJA	Smt. Jayashree Gogte	Best Girl Student
+15	14BD1A052S	MANISHA RAO	Dr. Pandit Rao Palnitkar	Best Outgoing Student
+16	14BD1A0521	AURANGABADKAR MOHAK	Hari Hara Sharma	Best Orator
+
+Endowment Awards-2017
+S.No	RollNumber	Name of the Student	AwardName	AwardFor
+1	13BD1A0432	M CHANDRA SHEKAR	Maharishi Dayanand Saraswati	College Topper
+2	13BD1A0432	M CHANDRA SHEKAR	Keshava Rao Koratkar	ECE 1st Rank
+3	13BD1A0409	C VIMAL	Keshava Rao Koratkar	ECE 2nd Rank
+4	13BD1A0451	TANUSHREE CHUNGI	Keshava Rao Koratkar	ECE 3rd Rank
+5	13BD1A0516	GANNU SAIMATHA	Vinayak Rao Vidyalankar Koratkar	CSE 1st Rank
+6	13BD1A0517	GUNDALA PRAVEENA	Vinayak Rao Vidyalankar Koratkar	CSE 2nd Rank
+7	13BD1A0502	AKANKSHA BODHANKAR	Vinayak Rao Vidyalankar Koratkar	CSE 3rd Rank
+8	13BD1A1232	A NIYATI SHAH	Narayan Rao Pawar	IT 1st Rank
+7	13BD1A1226	MANDAVALLI DURGA LAVANYA	Narayan Rao Pawar	IT 2nd Rank
+8	13BD1A1211	DODLAPATI SHAILAJA	Narayan Rao Pawar	IT 3rd Rank
+9	13BD1A1003	ANIRUDH NYALKALKAR	Justice Gopal Rao Ekbote	EIE 1st Rank
+10	13BD1A1004	AVASARALA SAI SRUTI BALA	Justice Gopal Rao Ekbote	EIE 2nd Rank
+11	13BD1A1026	LAKSHMI LAHARI DUVVURI	Justice Gopal Rao Ekbote	EIE 3rd Rank
+12	13BD1A0502	AKANKSHA BODHANKAR	Smt. Jayashree Gogte	Best Girl Student
+13	13BD1A0560	YADDANAPUDI SRI DIVYA	Dr. Pandit Rao Palnitkar	Best Outgoing Student
+14	13BD1A1238	PRAHARSHITA KRISHNA	Hari Hara Sharma	Best Orator
+
+Teaching Learning Evaluation
+Attaintments
+Course Outcomes
+Teaching Learning process

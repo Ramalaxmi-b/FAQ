@@ -1,0 +1,942 @@
+Research
+Research is the foundation of any nation’s economic growth and Keshav Memorial Institute Of Technology (KMIT) is committed to long term research in emerging areas of engineering and technology.
+
+Furthermore, recognizing the importance of R & D in the vertical growth of the institution and established R&D cell to focus on the scientific and industrial Research in various disciplines. For the purposes of the same, a state-of-art, customized research lab has been built
+
+The cell facilitates, channelizes, records, and regulates all the academic, sponsored, collaborative research projects and consultancy works in the Institute. Subsequently, KMIT has academic and research collaboration with reputed institutes like, DRDL Tech Mahindra and many more. Faculties of various departments have received funding from both Government & Non-Government agencies.
+
+OUTCOMES
+Enhanced Academic Reputation:
+
+By committing to long-term research in emerging areas of engineering and technology, KMIT can establish itself as a hub for innovative research, thus enhancing its academic reputation both nationally and internationally.
+
+Economic Growth:
+
+Through research and development activities, KMIT can contribute significantly to the economic growth of the nation. Research outcomes could lead to technological advancements, patents, and innovations that may have commercial applications, thereby fostering economic development.
+
+Industry Collaboration:
+
+Collaborating with reputed institutes and industry partners like DRDL, Tech Mahindra, and others can lead to mutually beneficial relationships. Industry collaborations can provide access to resources, expertise, and funding, while also offering students and faculty opportunities for real-world applications of their research
+
+Knowledge Creation and Dissemination:
+
+The establishment of a dedicated R&D cell and research lab can foster a culture of knowledge creation and dissemination within the institute. This can lead to the generation of new insights, publications, and intellectual property, contributing to the advancement of science and technology
+
+Funding Opportunities:
+
+By receiving funding from both government and non-government agencies for research projects, faculty members can pursue ambitious research agendas without being constrained by financial limitations. This financial support can also lead to the acquisition of cutting-edge equipment and infrastructure for research purposes.
+
+Student Involvement and Engagement
+
+Students can benefit from participating in research projects, gaining valuable hands-on experience, and exposure to cutting-edge technologies and methodologies. This can enhance their academic learning and better prepare them for future careers in research or industry.
+
+The R&D Team
+S.No	Name	Role
+1	Prof. Vinay Patankar	Convenor
+2	Dr R Devika Rubi	Core Member
+3	Dr S Rajasekaran	Core Member
+4	Ms I Tejasvi	Co-ordinator
+5	Ms Haleema Bushra	Co-ordinator
+6	Ms Prabhavati Devi	Co-ordinator
+7	Mr Shiva Kumar	Co-ordinator
+8	Mr B Niranjan Kumar	Co-ordinator
+
+Objectives:
+To promote a research hub facilitating multiple research centers covering heterogeneous research areas that ultimately lead to publications and ED.
+
+To enhance the quality of quantitative research.
+
+To amplify collaborative research with premier Institutions and Industries.
+
+To involve students in research by vertical integration strategy.
+
+To focus the research on open community problems.
+
+To encourage registered researchers (Faculty and Students alike) to publish findings.
+
+Research Publications
+
+Publication Policy
+
+Research E-Resources
+
+Publication Committee
+
+List of Publications
+
+List of Patents
+
+Reimbursement Form
+
+Code of Ethics
+
+Research Objectives -
+Research Labs
+Biomedical imaging
+Bioinformatics
+cfd
+Iot and Robotics
+
+Center of Excellence
+NUIDIA
+UIRTUSA
+
+Sponsored Research -
+BIRAC -
+We have been involved in the development of Clinical Translational Research CAD (Computer Aided Disease Detection & Diagnostics System) for various cancers. The said CAD system is an AI powered, end-to-end clinical diagnostics workflow in line with CAP (College of American Pathologists) protocol, include all biomedical imaging (Pathology, Radiology) biomarkers identification for various cancers, initially for Breast Cancer. We have been awarded INR 50 Lakhs for this project (BIRAC/IKP01207/BIG-16/20) by BIRAC (Bio-technology Industry Research Assistance Council), Dept. of Biotechnology, and Govt. of India.
+
+Note: Dr.Rohit Tapadia, Tapadia Diagnostics Center, Hyderabad is providing clincial protocol guidance and also validating the entire product development. We also collaborating with few named Cancer Hospitals across the region.
+
+The team working on BIRAC is the same as the one for Bio Medical Imaging.
+
+BIRAC Team :
+
+S.No	Faculty Name
+1	Dr S Rajasekaran (Principal Investigator)
+2	Dr Rohit Tapadia
+3	Dr. R.Devika Rubi
+3	Prof. Vinay Patankar
+Student Members :
+
+S.No	Roll No.	Student Name
+1	17BD1A050T	Mr. Kanneganti Sai Rohith
+2	17BD1A051A	Mr. Pingali Raghavendra Suraj
+3	17BD1A051E	Mr. Priyal Jain
+4	17BD1A057Q	Ms. Swathi Gupta
+5	17BD1A050U	Mr. Kasavaraju Abhay Krishna
+6	17BD1A050Q	Mr. Kala Samyak Jain
+7	17BD1A051N	Ms. Sri Laxmi Sai Sahithi Dendukuru
+8	17BD1A0432	Mr. Kota Ruchik
+9	18BD1A0561	Mr. A Sai Vijaya Bhargavi
+10	18BD1A050P	Mr. Kathoroju Harsha Vardhan
+11	18BD1A051A	Mr. Telukunta Vijay Abhinav
+12	18BD1A055E	Mr. Srinivas Yadav
+13	18BD1A051N	Mr. Vivek Rupender Gopu
+14	18BD1A051W	Mr. Yerramallu M S S Krishna Deep
+ 
+Auto Education Tools -
+Telescope
+KMIT had launched digital platform for teaching and learning process for undergraduate students of all streams in 2016 by Teleparadigm Networks. The platform is built in such a way that activities and classrooms can be scheduled in advance. Students login with login credentials provided to them by system administrator as per schedule of course the student is enrolled into. Students can be enrolled in multiple courses simultaneously. Students will be able to view activities in their dashboard. They need to install Adobe Connect to attend the virtual class in this platform.
+
+In Adobe connect has following features:
+
+Audio
+
+Video
+
+Recording
+
+Chat
+
+Polls
+
+Attendance
+
+Share screen
+
+Tessellator
+Tessellator is KMIT’s learning management system. It is a customized version of MOODLE, an open source learning management system provided by Google. We, at KMIT, have customized it as per our needs and have been using it on multiple networks. It provides an option of two different modules. After each programming class, students are required to take a quiz which is a collection of multiple choice questions. Once they submit the quiz, they are presented with a form where they have guidelines to write code( program Eg: JAVA, C) pertaining to the class held. There are usually three programs given to the students as a part of the test. If the student is a slow learner, he/ she might be able to work on a single program. The fast learners may go to the 3rd program. Google’s platform MOODLE by itself doesn’t have the code compilation technique but we at KMIT have extended its capabilities to suffice our needs and have added code compilation techniques for JAVA, C and few other programming languages.
+
+Other Research projects -
+AY-2023-2024
+S.No	Project Title	Type	Funding Agency	Amount	Duration
+1	A Mutli-GPU Implementation of Cerans Solver	Sponsored Research	Defence Research and Development Laboratory	₹ 1999000	2 years (ongoing)
+2	Software tool to perform Detailed Subsystems Level Checks and to report information about Aerospace vehicle health	Sponsored Research	DRDO - Hyd	₹ 9.75 Lacs	Ongoing
+3	Computer Aided Diagnostic system for cancer (BIRAC/IKP01207/BIG-16/20)	Sponsored Research	BIRAC	₹ 15 Lacs	Ongoing
+
+AY-2022-2023
+S.No	Project Title	Type	Funding Agency	Amount	Duration
+1	A Mutli-GPU Implementation of Cerans Solver	Sponsored Research	Defence Research and Development Laboratory	₹ 19,99,000	2 years (ongoing)
+2	Computer Aided Diagnostic system for cancer (BIRAC/IKP01207/BIG-16/20)	Sponsored Research	BIRAC	₹15L	Ongoing
+
+AY-2021-2022
+S.No	Project Title	Funding Agency	Type	Amount	Duration
+1	Object Detection and Tracking (ODT) in Infrared Images with Application to Guidance and Control	Sponsored Research	ADVAITA CARS	985000	6 months
+2	Computer Aided Diagnostic system for cancer (BIRAC/IKP01207/BIG-16/20)	Sponsored Research	BIRAC	₹15L	Ongoing
+3	Face detection door lock system using raspberry pi	Research	Self Funded	NA	Ongoing
+4	Automated face mask detection & temperature alert system	Research	Self Funded	NA	Ongoing
+5	Drone for Defense Application	Research	Self Funded	NA	Ongoing
+
+AY-2020-2021
+S.No	Project Title	Funding Agency	Type	Year	Amount
+1	CAD4MBC with customization	Yashoda Hospitals/Indo American	Research	Ongoing	₹15L
+2	Defining new crypto protocols for signal processing
+to be used in SDR applications for missile Design	DRDL	Research	2020	Self Funded
+
+AY-2019-2020
+S.No	Project Title	Funding Agency	Type	Year	Amount
+1	Spider Robot	KMIT	Research	Ongoing	Self Funded
+2	Walking robot	KMIT	Research	Ongoing	Self Funded
+3	CADC	BIRAC	Sponsored Project	2019	₹50L
+4	Virtual Police Station	SIH	Innovation/EDC	2019	NA
+5	Kisaan portal	Kisan Forum Pvt Limited - SIH	Innovation / EDC	2019	₹1L
+6	Spider Robo	KMIT	Research	2019	Self Funded
+7	Doshi Anveshan Yantra	KMIT	Research	2019	Self Funded
+
+AY-2018-2019
+S.No	Project Title	Funding Agency	Type	Year	Amount
+1	Abhimanyu Humanoid	KMIT	Research	2018	Self Funded
+2	Smart And Friendly Irrigation System Using IOT	Teleparadigm	Research	2018	₹30,000
+3	Control Systems Lab	KMIT	Research	2018	Self Funded
+AY-2016-2017
+S.No	Project Title	Funding Agency	Type	Year	Amount
+1	EDC Lab	KMIT	Research	2016	Self Funded
+
+Consultancy Projects -
+Crime Free Bharat-An MP Police Initiative
+Crime Free Bharat Mission is dedicated to creating holistic and comprehensive solutions for creating crime free Bharat. Focus is on internet protocols, cybercrimes, cyber forensic and investigation and cyber security.
+
+KMIT and NGIT signed an MoU to work together on the above initiative. This required both Faculty members and students of both the institutes to work with with Shri Maithili Sharan Gupta, DGP Special Reforms MP Gov, to create solutions that would align with the goals of Crime Free Bharat initiative.
+
+Start Date : June 25th 2020
+
+End Date : Sep 25th 2020
+
+Projects :
+
+Below are the projects that were part of the internship program.
+
+S.No	Title	Description
+1	E-Payment Service	E-payment service using bank accounts, debit cards, credit cards and all other options.
+2	Smart Investigation App	SMART Investigation App and Investigation Support module for Community App
+3	Evidence Requisition system	Requisitioning of information from various sources such:
+a) Telecom service Providers
+b) Banks and financial institutions
+c) Reservation Systems: Trains, Bus and aeroplanes
+d) CCTV Systems and IOT devices
+e) Revenue, cooperative society and others
+4	Bharat Crypto Sign	Micro service (back end service) - Capturing signatures :
+a) Photo Signature
+b) Optical Signature
+c) Digital Signature (OTP verified)
+d) Virtual signature with real time encryption with date, time and location stamp and protection through block chain technology: This service would be integrated wherever required.
+5	Doshi Anveshan Yantr	Investigation related database management, data mining and data analytics : Creating database as attributes of criminal profiles.
+a) Facial features, facial expressions, Gait, BMI, Apparel, Vehicles and Associates: with date, time and location stamp, frequency of use, association with crime related happening
+b) Crime related information: criminal profiles
+c) Route related information
+d) Criminal cluster and hot spots
+e) Triggering task commands to CCTV system and IOT Devices
+f) Identifying evidence and packaging them with certificate of integrity, certificate of admissibility and certificate of chain of command.
+Students :
+
+Below are the students who were part of the program.
+
+S.No	Name	College
+1	Mr. A Sriram Reddy	KMIT
+2	Mr. Vivek Rupender Gopu	KMIT
+3	Mr. Kathuroju Harsha Vardhan	KMIT
+4	Mr. Telukunta Vijay Abhinav	KMIT
+5	Ms. Sweta Vooda	KMIT
+6	Mr. P Sai Varshith	KMIT
+7	Mr. Manda Hrithik	KMIT
+8	Mr. Vegi Shanmukh Chowdary	KMIT
+9	Mr. V.Aasrith	KMIT
+10	Mr. Krishna Deep Yerramallu	KMIT
+11	Mr. Abhishek Dhatrika	KMIT
+12	Mr. Sai Venkat Arjun Pathy	KMIT
+13	Mr. Trishool Parvataneni	KMIT
+14	Mr. Ritish Murki	KMIT
+15	Mr. Mithilesh Kumar Devaki	KMIT
+16	Mr. Pranay	KMIT
+17	Mr. Shubham Jain	KMIT
+18	Ms. Namira	KMIT
+19	Mr. Murki Sai Srikanth	KMIT
+20	Mr. Syed Zeeshan Abbas Jafferi	NGIT
+21	Mr. Ayush Modi	NGIT
+22	Mr. Jammula Dinesh Reddy	NGIT
+23	Mr. Bheemreddy Soumya Reddy	NGIT
+
+Other Consultancy Projects-
+AY 2023-24
+ 
+AY 2022-23
+ 
+AY 2021-22
+ 
+AY 2020-21
+ 
+AY 2019-20
+ 
+AY 2018-19
+ 
+AY 2017-18
+ 
+AY 2016-17
+ 
+S.No	Project Title	Type	Funding Agency	Amount	Duration
+1	CG 360 Projects	Consultancy	Cyber Guards - 360	₹ 3.85 Lacs	Ongoing
+2	Innovative Clinical Imaging Analysis Research	Consultancy	Digi Clinics	₹ 68.10 lacs	5 weeks
+3	International Finishing School	Consultancy	ProCareer, California	49200 USD	Ongoing
+
+Publicatons and Patience -
+KMIT Publication Policy-
+Vision:
+To be a premier Engineering R&D institution in the region by 2023.
+
+Mission in 2020-21:
+Minimum 3 Funded Projects and 25 Research Publications (Peer-Reviewed journals, UGC journals)
+
+Procedural Objectives:
+S.No	Objective
+1	1. All the faculties (both doctorates and non-doctorates) are encouraged to execute the research and publish minimum twoor more publications in a year.
+2	2. Either as an individual (minimum two publications per year) or group of max 3 members (Six publications per year for a group).
+3	3. All the doctorates/Subject Experts (selected by the HOD) in the dept should be the reviewers of the publication meetings scheduled by the dept.
+4	4. Each publication will carry 20% (Max two publications) in the faculties’ API (Academic Performance Indicator) towards their annual performance review, subject to following conditions.
+5	5. Each publication will get reimbursement of 25-100% of publication charges with the cap of Rs.50,000, based on quality of journal.
+6	6. Management encourages to associate the students for the implementation of the publication, so that the research skill is imparted on to the students.
+7	7. If the students are included, they should be rewarded by adding their names in the publication.
+8	Ensure that your publication has "Author’s institution affiliation as Keshav Memorial Institute of Technology".
+9	For the publications from the funded projects will be fully reimbursed from the funding.
+10	After the publication, each faculty need to share the following publication details, Title, Journal Name, period of publication, ISBN/DOI to the respective publication coordinator for the college records
+Suggested Execution strategy
+1
+
+Each department should schedule and conduct three Publication Review Meetings (PRMs) by the Dept Doctorates, Subject Experts and HODs in every six months, or as needed.
+2	
+Each faculty/group should share a research execution workplan (a work sheet) with following information at the First PRM to the department publication coordinator
+
+Name of the Research Domain
+Short Description of the proposed problem
+SW/Technologies used in implementation/research
+Expected date to publish the paper
+Planned SCI/Scopus/UGC Listed Journal Name
+Work Plan Status Report Dates (Min 3 dates)
+Required number of students and their skillset/interest
+Any other resource required....
+Remarks
+3	PRMs must ensure publication progress, status in line with the published workplan of the respective department.
+4	All the documents, including PRM schedules, publication workplans, PRM Evaluation and publication details, along with other relation publication documentation at various stages, like periodic progress reports etc are fed in properly and regularly in college documentation system by the respective department publication coordinators
+5	Authors should ensure that the journals are listed in the UGC list as on that date. Authors should take a screenshot of UGC listing of the said journal as on that date for the statutory compliance and share the screenshot with date, to publication coordinators of respective department
+6	Management will provide support for implementation, converting to project, fund/grant writing, patent, productization of your project with primary ownership, principal investigatorship to the respective owner.
+7	Management encourages each group/faculty to apply for external funding (Eg. DBT, UGC, ICMR, SERB, DST and Private funding agencies etc) to develop application projects based on their publications
+8	Management will happily provide college incubation centre for the product/project development during project/product initiation.
+9	Request all the faculties to contact the following faculties, who are the R&D, Publication Committee members for their concerns, queries and suggestions.
+Mr.Vinay Patankar
+Dr.Rajasekaran Subramanian
+Dr.R.Devika Rubi
+
+Publication Committee Members-
+Objectives:
+To promote a research hub facilitating multiple research centers covering heterogeneous research areas that ultimately lead to publications and ED.
+
+To enhance the quality of quantitative research.
+
+To amplify collaborative research with premier Institutions and Industries.
+
+To involve students in research by vertical integration strategy.
+
+To focus the research on open community problems.
+
+To encourage registered researchers (Faculty and Students alike) to publish findings.
+
+S.No	Name of the Member	Department	Designation
+1	Prof. Vinay Patankar	R&D	Committee Head
+2	Dr S Rajasekaran	H&S	Core Committee Member
+3	Dr R Devika Rubi	H&S	Core Committee Member
+4	Ms Harika	CSE	Dept. Coordinator
+5	Ms Swarajya Lakshmi	IT	Dept. Coordinator
+6	Ms Prabhavati Devi	ECE	Dept. Coordinator
+7	Mr Shiva Kumar	EIE	Dept. Coordinator
+8	Mr Vamsidhar	H&S	Dept. Coordinator
+
+List of Publications -
+SNo	Name of The Journal	Author/co-Authors	Title	Volume/issue	Year	ISBN/DOI
+1	SIIM-CMIMI22: Conference on Machine Intelligence in Medical Imaging, John Hopkins, Baltimore, MD, USA	Dr. Rajasekaran Subramanian, Dr. R. Devika Rubi	TUBULES DETECTION ON BREAST CARCINOMA WHOLE SLIDE IMAGES USING ARTIFICIAL INTELLIGENCE DEEP LEARNING MODEL	Abstract ID:1308482	2022	
+2	Medical Research Archives	Dr. Rajasekaran Subramanian, Dr. R. Devika Rubi	Quantitative Progression analysis of Post-Acute Sequelae of COVID-19, Pulmonary Fibrosis (PASC-PF) and Artificial Intelligence driven CT scoring of Lung involvement in Covid-19 infection using HRCT-Chest images	Volume 10, Issue 10	2022	2375-1924
+3	International Journal of advanced computer science and applications	Dr. Rajasekaran Subramanian, Dr. R. Devika Rubi	Web based Mitosis detection on Breast Cancer Whole Slide Images using Faster R-CNN and YOLOv5	Volume 13,Issue 12	2022	2156-5570
+4	International Journal of advanced computer science and applications	Dr. Rajasekaran Subramanian, Dr. R. Devika Rubi	KMIT-Pathology: Digital Pathology AI Platform for Cancer Biomarkers Identification on Whole Slide Images	Volume 13,Issue 11	2022	2156-5570
+5	GIS .SCIENCE DieZeitschrift fur geoinformatik	Madduri Narsimlu	An innovative approach to Predict Learning Advertisement of customers in DM	Volume 9, Issue 06	2022	1869-9391
+6	GIS .SCIENCE DieZeitschrift fur geoinformatik	Madduri Narsimlu	An innovative research for Fraud Detection of Real time Financial Data using Predictive Analytics	Volume 9, Issue 07	2022	1869-9391
+7	NOVYI MIR RESEARCH JOURNAL	Madduri Narsimlu	Detection of Faulty Online Reviews Using Predictive Analytics	Volume 7, Issue 08	2022	0130-7673
+8	Asian Journal Of Chemistry	Swathi Chidaraboyina	Facile Chemical Synthesis Of Pure Cu Doped CeO2, Nanoparticals : Evaluation of Fundamental Properties and Photocatalytic Activity on Rhodamine B Dye	Volume 34, Issue 12	2022	0970-7077
+9	Journal of engineerng computing and architecture	Boreda Varsha	An Efficient Challenges and Future Perspectives using Rare Pattern Mining	Volume 12 Issue 12	2022	1934-7197
+10	Proceedings of Internation conference on augmented intelligence and sustainable systems	B.Madhurika	Implementation of sentiment Analysis system using DLCNN based opinion mining	-	2022	Fd
+11	.Journal of Engineering Computing and architecture	Dr. B kiranmani Dr. B Jyoshna Dr.M Swapna , Dr. G Narender	A Novel Approach for masquerader attact detection system using KBANN algorithm in muti level cloud	Volume 12, Issue 07	2022	ISSN - 1934-7197
+12	Lecture notes on data engineering and communication technologies (Springer Proceedings)	Dr. B kiranmani	Machine Learning based Breeding value prediction system ML-BVPS	-	2022	978-981-16-6289-8
+13	Mathematical methods for engineering applications (Springer Proceedings)	U Balakrishna	Nano Z Seperation Axioms	Volume-10 PP 1007	2022	978-3-030-96401
+14	Heat Transfer Wiley	Mohammaed Younus	Numerical investigation of activation energy of radiative magnetohydrodynamic williamson nanofluid flow	PP 1-25	2022	2688-4542
+15	Journal of Xi'an University of architecture & Technology	T.V.A.P.Sastry,N.L.Bikshu	Peristaltic Transport of Rabinowitsch Fluid Flowing in an Inclined channel with Permeable walls	Volume 14, Issue 9	2022	ISSN - 1006-7930
+16	Solid State Communication	P.Neelima	Ni0.48Cu0.12Zn0.4Fe2O4+ Paraformaldehyde NanoComposites as Microwave Absorbent dominant materials	Volume - 114790 PP 351	2022	0038-1098
+17	Indian journal of natural sciences	Dr.M Srinivas	Exposure to non ionizing electromagnetic radiationHuman health	volume 13,issue 71	2022	ISSN-0976-0997
+18	Journal of Mathematical and Computational Science	Dr. G Mahesh	An improved newton rapson method with quadratic convergence for solving non linear transcendental equations	Volume 12	2022	ISSN-1927-5307
+19	communication in mathematics and applications	Dr. G Mahesh	A new root finding method for uni variante non linear transcendental equations with quadrqatic convergence	Volume 13 No 1	2022	ISSN-0975-8607
+20	International journal of scientific research in science and technology	Chetluru Rohini	Novel study on deisgn and implementation of a cyber physical industrial control system by using cyber security techniques	Volume 9 issue 5	2022	2395-6011
+21	Computation vision and bio inspired computing	K Bhargavi	Machine Learning based Sentiment analysis towards indian ministry	Volume 1420 PP 381-391	2022	978-3-319-71767-8
+22	International conference series of IEEE	Ch Sita Kameswari	OXGBoost: An Optimized eXtreme Gradient Boosting Algorithm for Classification of Breast Cancer	-	2022	-
+23	[IEEE] 2022 6th International Conference on Devices, Circuits and Systems (ICDCS)	J kamal Vijetha	Segmentation and classification methods of mammograms : A case study	-	2022	2644-1802
+24	International journal of advanced computer science and application	R V Gandhi	Domain human recognition techniques using deep learning	Volume 13 no 6	2022	978-1-6654-5637-1
+25	AIP American Institute of physics Conference Proceeedings	J Pramada	Characterization of partial lattices via measures		2022	-
+26	Design Engineering	Dr.M Swapna , Dr. B kiranmani Dr. G Narender Dr P Pavan Kuamr	An Udapte review on CRISPR/CAS9 based Gene editing in plants	Volume 8 Issue-08 PP 13496-13511	2021	ISSN - 0011-9342
+27	International journal of Engineering research and technology	Dr. B kiranmani	Transcript Factors Associated with disease resistance in plants and their potential for crop inprovement	Volume 9 , Issue 08	2021	ISSN - 2278-0181
+28	International journal of Engineering research and technology	Dr.. Bejjam Kiranmai	Techniques for rice leaf disease detection using machine learning algorithms	Volume 9 , Issue 08	2021	ISSN - 2278-0181
+29	Journal of Interdisciplinary Cycle Research	Golla Venkateswarulu	Text mining techniques used and applications	Volume 08 , Issue 03	2021	ISSN - 0022-1945
+30	International conference on innovations in engineering and technology	Aruna Mailavaram	Horizontal Scalability based load balancing in cloud computing for efficient task allocation using group task algorithm	-	2021	-
+31	International conference on essence of mathematics in engineering applications 21-053	J Pramada	Special situation where the outer measure via order preserving valuation on a particale lattice obeys the outer measure generated by measure	-	2021	-
+32	API Conference Proceedings 2364	U Balakrishna	Z-open Sets in nano topological spaces	Volume-10 PP1063	2021	-
+33	International journal of all research education & scientific methods	Aruna Mailavaram	Scalability through Application Delivery Controllers(ADC) for Load Balancing in cloud computing	Volume 9,Issue 10	2021	2455-6211
+34	Internal journal of computer networks and information security	Patil Yogita Dattatraya	Multi Duty Cycle Scheduled Routing in Wireless Sensor Network-lifetime Maximization	Volume - 5 ,PP 55	2021	2074-9090
+35	Traitement du Signal	Sreenivasulu, Vallamchetty; Wajeed, Mohammed Abdul	Image Based Classification of Rumor Information from the Social Network Platform.	Volume 38, Issue 05 p1413-1421	2021	0765-0019
+36	International Journal of Medical Science and Current Research (IJMSCR).	Rajasekaran Subramanian, C.Vaishnavi, Devika Rubi, Nischal Singi.	KMIT–R.AI.DIOLOGY:AI driven Mobile and Web platform for Radiology Imaging Diagnostics	Accepted. Currently awaiting publication	2021	
+37	International Journal of Medical Science and Current Research (IJMSCR)	Rajasekaran Subramanian,Devika Rubi, Rohit Tapadia, Aaditya Pabbisetty	ISUP grading for Prostate Cancer Pathology Images using Deep Learning	Volume 4, Issue 5, Page No: 1384-1394	2021	ISSN - print
+: 2209-2870
+online :
+2209-2862
+38	IAEME(IJARET)	Banoth Ananathram	A Survey Of Secure Cloud Storage Mechanism: Challenges And Its Solutions	Volume 12, Issue 1	2021	0976-6499
+39	IJM	Madduri Narsimlu	Case Study: Identifying The Best Digital Media Based On Lead Conversions Of Digital Marketing Data Using Decision Tree Algorithm	Volume 12, Issue 01	2021	0976-6502
+40	Turkish Journal of Physiotherapy and Rehabilitation	C S R Prabhu	Migration of conmtainerised Microservices in the FOG Computing Environment	Volume 32, Issue 03	2021	2651-4451
+41	JGE(journal of green engineering)	Challa Sundeep Babu	Environment Safe Modelling of Automatic Helmet Detection using SVM Techniques	Volume 11, Issue 02	2021	1511-1524
+42	Jijnasa	R.V.Gandhi	Data Mining Intellegince With Big Data Analytics	Volume 38, Issue 04	2021	0337-743X
+43	JOICS	R.V.Gandhi,Kota Harini	E-Learning with ML Applications	Volume 11, Issue 02	2021	1548-7741
+44	Springer	C S R Prabhu	Load Balancing in the Fog Nodes using Particle Swarm optimisation-based enhanced Dynamic resource allocation method	Volume 11, Issue 07	2021	
+45	Innovative Research Consultancy Springer	Dr.S Padmaja	Feature Impact on Sentiment Extraction of TEnglish Code Mixed Movie Tweets	487-493	2021	978-16-1502
+-3_48
+46	IJM	M Narsimlu, M Sheshu Kumar	Futuristic Research on Digital Marketing Data to identify leads using Predictive Analytics	Volume 12, Issue 06	2021	0976-6502
+47	Web of Science	K L S Sirisha	Prevent the Source code from Software reverse Engineering using Hybrid Techniques	Volume 14, Issue 01	2021	2005-4262
+48	IJGDC	A Gnanesh	SMQA:Similarity Nodes Query Algorithm Based on Large Dynamic Evolution of Graph	Volume 12, Issue 02	2021	2005-4262
+49	NCWISET(Web of Science Journal)	Rupa Devi	Network Intrusion Detection System using KNN and Naive BAYES Classifier	Volume 12, Issue 07	2021	8226 - 8235
+50	IJAS	V Archana Reddy	Heart Disease Classification and Risk Prediction by using Convolutional Neural Network	Volume 12, Issue 02	2021	2008-8019
+51	Springer	S Padmaja	Text Processing of Code Mixed Telugu-English Twitter Data	pp 147-155	2020	1860-4749
+52	JES	V.Vidyasagar,R.V.Gandhi,T.Spandana	Pandemic Ehr Management Using Big Data Applications	Volume 11, Issue 7	2020	0377-9254
+53	IJGDC	R.V.Gandhi	The Automate Process of Plant Disease Detection and Classification from an Image Based on Artificial Neural Network	Volume 13 issue2	2020	2005-4262
+54	Journal of Science Technology and Development	Kethineni Venkateswarlu, Nellore Sudha, Dr. P. Pavankumar	Implementing HOG features to Recognize Multilingual Characters in Machine Learning	Volume 9 Issue 7	2020	0950-0707
+55	The Journal of Information and Computational Science	Challa Sundeep Babu, G Aparna	Blood Pressure Prediction using Machine Learning algorithms	Volume 10, Issue 9	2020	1548-7741
+56	MJCS	C S R Prabhu	Fog Analytics:A Survey	Issue 1	2020	-
+57	Strad Research	Dr. G. Narender,M. Sreelaxmi ,Dr. P. Pavan Kumar	An Information Query retrieving analysis structure using Adaptive engine Interpretation	Volume 7, Issue 6,	2020	0039-2049
+58	AIJREAS	Gaddeboina Suresh	Topological Secure Routing Paths in software switched networks	Volume 54, Issue 2	2020	2455-6300
+59	IJARET	Charan Singh,Dr. P. Pavan Kumar,Naveen Kumar	Analysis of Light weight smart Authentication Protocol Schemes for Effective Communication in smart Environment	Volume 11, Issue 12	2020	0976-6480
+0976-6499
+(online)
+60	Journal of the Maharaja Sayajirao University of baroda	Arshiya Begum	Deep learning techniques for visual navigation of unmanned ground vehicles	Volume 54, Issue 2	2020	0025-0422
+61	Web of Science(STRAD Research)	Kota Harini,Gayathri Tippani	Pruning of automated waste called Sequencer in Machine learning	Volume 7, Issue 11	2020	0039-2049
+62	IJSR	Nenavath Chander	Block Chain for Health Records Sysytem Storage using Attribute-Based signature	Volume 9, Issue 12	2020	2319-7064
+63	IJARET	Merugu Swetha	Feature Recognition : A contemporary Survey of Growing needs blended with Machine Learning for surveillance,Security and Intelligent Systems	Volume 11, Issue 12	2020	0976-6480
+64	Journal of the Maharaja Sayajirao University of baroda	Shailaja,B Manasa,T Spandana	Global Atlas for Pandemic data analysis	Volume 54, Issue 2	2020	0025-0422
+65	JES (Journal of Engineering Sciences)	G Venkateswarlu	A Taxonomy of Security Services in Security - attacks Through Artificial Intelligence	Volume 11,Issue 7	2020	0377-9254
+66	JGE(journal of green engineering)	B.Jyoshna	Shoo in: A novel key generation in cloud	volume 10 Issue 9	2020	6561-6568
+67	Intelligent Systems and Computing 993	Prabhu CSR, Gandhi R, Jain A K, Lalka VS, Thottempudi SG, Prasada Rao PVRD	A Novel Approach to Extend KM Models with Object Knowledge Model (OKM) and Kafka for Big Data and Semantic Web with Greater Semantics	pp.544-554 Volume 993	2020	Conference
+68	IAEME	Srinivas Mekala	kernal PCA Based dimensionality reduction techniques for pre processing of telugu text documents for cluster analysis	Volume 11, Issue 11	2020	0976-6499
+69	ICCIDE	T.V.Divya	A Walk Through Various Paradigms for Fake News Detection on Social Media	Volume 56,Issue 1	2020	2367-4512
+70	JOURNAL OF CRITICAL REVIEWS	Dr. S.V. Vasantha	Path-Hop Based Secure Aodv To Detect Black-Hole And Gray-Hole Attacks In Manet	Volume 7, Issue 18	2020	ISSN-2394-5125
+71	JGE(Journal of green engineering	B.jyoshna	Secure remote health care application in Green cloud environment	Volume 10,Issue 9	2020	ISSN:2245-4586
+(Online)
+72	IJGDC	Dr.P.Pavankumar, Dr.G.Narender,B.Varsha	SCCN: Security in Controller of Computer Networks for Generating Dynamic ID Virtualization	Volume 13, Issue 02	2020	2005-4262
+73	ICRCSIT(Sambodhi)	R.V.Gandhi,K. Sairam,Kota Harini	An effective improvement on selection process in DNA Data.	Volume 43, Issue 03	2020	978-93-
+80831-66-4
+74	JOICS	P.Veeranjaneyulu	Green IOT application using relaxation based algorithm	Volume 11, Issue 02	2020	1548-7741
+75	IJATCSE	Challa Sundeep Babu	A UI based Co-relational Analysis for Diabetic Prognosis using SVM Techniques	Volume 9, Issue 05	2020	2278-3091
+76	International Journal of Advanced Trends in Computer Science and Engineering	B Madhurika	AirLine Tweets Sentiment Analysis using RNN and LSTM Techniques	Volume 9, Issue 5	2020	2278-3091
+77	European Journal of Molecular & Clinical Medicine	Dr.Rajasekaran Subramanian , Dr.Devika Rubi, R.Gayathri Lakshmi (Research Intern) , Priyal Jain (Research Intern) , Sai Rohith Kanneganti (Research Intern)	Breast Cancer Lesion Detection & Clasification in Radiology Images using Deep Learning	Volume 7, Issue 3	2020	2515-8260
+78	European Journal of Molecular & Clinical Medicine	Dr.R.Devika Rubi, Dr.Rajasekaran Subramanian, Srinivas Yadav (Research Intern) , Vijaya Bhargavi (Research Intern)	Automatic Identification of Covid-19 regions on CT-images using Deep Learning	Volume 7, Issue 4	2020	2515-8261
+79	IP Journal of Diagnostic Pathology and Oncology	Dr Rajasekaran Subramanian, Dr R. Devika Rubi, Abhay Krishna Kasavaraju (Research Intern), Samayk Jain (Research Intern), Swathi Guptha (Research Intern), Suraj Raghavendra Pingali (Research Intern)	Automatic classification of sentinel lymph node (SLN) metastases in breast carcinoma whole slide image (WSI) through densenet deep learning network	5(2):144–150	2020	2581-3714
+80	IP Journal of Diagnostic Pathology and Oncology	Dr Rajasekaran Subramanian, Dr R. Devika Rubi , Sai Sandeep Mutyala (Research Intern)	Automatic carcinoma identification from breast epithelial tissue WSI through U-Net deep learning network	5(2):163-168	2020	2581-3715
+81	Journal of Critical Reviews	Dr K BHARGAVI	Feature Extraction of DNA Barcodes For Prawn Species Using Image Processing	Volume 7, Issue 14	2020	ISSN-2394-5125,
+DOI:10.31838/
+jcr.07.14.561
+82	warse.org/ijatcse	Keerthi.M	Machine LearningTechniques For Life Expectancy Prediction	Volume 4, Issue 4	2020	2278-3091
+83	warse.org/ijatcse	Keerthi.M, B.Madhurika	Airline Tweets bSentiment Analysis using RNN and LSTM Techniques	Volume 9, Issue 5	2020	2278-3091
+84	Journalstd	Mr.Sudhakar nellore	Implementing HOG features to Recognize Multilingual Characters in Machine Learning”,	Volume 9, Issue 7	2020	0950-0707
+85	JOICS	Hima Bindu Sri, HimaBindu Bandu	A Survey on Text Summarization of Software Bug Reports	Volume 10, Issue 12	2020	1548-7741
+86	Springer	M Nikitha	Sentimemt Extraction from bilingual code Mixed social Media Text	NA	2020	DOI:10.1007/
+978-981-15-
+1097-7
+87	Maharaja Sayajirao University of Baroda	P Zohana, M Chandana	Cloud Computing Process Applications for Technologies	NA	2020	0025-0422
+88	IJIRSET	M Keerthi	An Efficient Intrusion Detection System with Deep Learning Model	Volume 9, Issue 12	2020	2320-6710
+89	Journal of the Maharaja Sayajirao University of Baroda	Manasa	Global Atlas for pandemic data analysis	NA	2020	0025-0422
+90	Materials Today Proceedings	J. Madhavan, S. Julian Savari Antony, Sakthisudhan Karuppanan, K. Venkatachalam	A 3x4 grid of Jerusalem crossed shaped patch strip mounted on epoxy materials & cancer detection by composites	NA	2021	2214-7853
+91	JSR	J. Kamal Vijetha, Srikanth . G, YJVS Ramakrishna Sharma,	Performance Evaluation of Adaptive Shrinkage Algorithm in Transform Domain for SAR Images	Vol. XII, Issue XI	2020	1781-7838
+92	IJRASET	1. Srikanth G , M. Manoher Rao, G. Hari Krishna, K. Purushotham, “	A Multi-Disciplinary approach for Real Time Health Monitoring using Internet-of-Things (IoT)”, International Journal for Research in Applied Science & Engineering Technology	Volume 8 Issue VII	2020	2321-9653
+93	NEC	P.Balakrishna, Dr.SJS.Antony	Quick Exchange Of Extrinsic Information For Fast Data Throughput Machine-Jet Polyglot	NA	2020	ISBN: 978-93-
+82829-87-4
+94	Sambodhi-UGC Care	P.Balakrishna, Dr.SJS.Antony	A Detail Review of a Fast Data Throughput using various studies	Vol-43, No.-02	2020	2249-6661
+95	Kala Sarovar UGC care group-1 Journal	A.Ravindar, Dr.SJS.Antony	A Review paper on high speed vedic Multiplier for VLSI Technology	Vol:-23, No.02(v)	2020	0975-4520
+96	Journal of Critical Reviews	Raja Sathish Kumar, Ratna Kumar Singavarapu, B.Srinu	Ultra Capacitor for Improving Power Quality of Distribution Grid by an Integrated Dynamic Voltage Restorer	Volume 7/ Issue11	2020	2394-5125
+97	International Journal of Power Electronics and Power Systems	Raja Sathish Kumar* , Dr. B. Venkata Prasanth, Luke John Baktha Singh Immaraju and P. Chandrababu	Comparison of Control Strategies for LFC of Modelled Thermal Power Generation	Volume 1/ Issue 1	2020	2643-2869
+98	IJERT	T Swetha, G.Nagasree Suma	IoT based Car Parkingand Display System with Minimized Parking Time using Raspberry Pi	Volume 9, Issue12	2020	2278-0181
+99	International Journal of All Research Education and Scientific Methods (IJARESM),	Dr.S. Udaya Laxmi	Impact of COVID 19 Lockdown on Air Quality Index in Hyderabad, India	Volume 9, Issue 1	2021	ISSN:2455-6211
+100	International journal of natural sciences	Dr.M.Srinivas	Solar Cell Efficiency:A Mathematical Approach	Volume2, Issue64	2021	ISSN:0976-0997
+101	English Language Teachers’ Association of India (ELT@I)	M.Sharada Mani	Enrichment of the teaching process through the 'Teaching for Understanding' Framework'	Page no:263-264	2021	ISSN2249-8052
+102	International Journal of All Research Education and Scientific Methods (IJARESM)	Sateesh Ravuri Dr. C. Hari Krishna	Investigation of Geometry under Different Lubrication Conditions in Cold Upset Forging of Aluminium Rings and Solid Cylindrical Specimens	Volume 9, Issue - 1	2021	ISSN:2455-6211
+103	International Journal of All Research Education and Scientific Methods (IJARESM)	A.Laxminarsimha Rao/Praveen kumar patil	Design and FE Analysis of Spherical Pressure Vessel under combined pressure and temperature loading	Volume 9, Issue 1	2021	ISSN:2455-6211
+104	Journal of Information and Computational Science	Sharmeela N Chungi	Role Of LSRW Skills In Empowering The Potential Tech Savant Learner	Volume 14, Issue 1	2021	1548-7741.
+105	Indian Journal Of Adult Education	Saritha Gone	The Impact of Performance management system on Employee Perfprmance	Volume 81, No 4(II)	2020	ISSN:0019-5006
+106	Anvesak	M.V.Rama	A study on customers perceptions towards life insurance in rural India	Volume 50, No.O2(1)	2020	ISSN:0378-4568
+107	International Journal of English and Literature	Dr. Shakuntala Agarwal	A Study of the Emergence and Growth of Indian Short Fiction in English	Volume 10, Issue 4	2020	ISSN: 2249-6912
+108	Indian Journal Of Adult Education	Nadikuda Surekha	Risk Mangement in Higher Institutions and University Level	Volume 81, No 4(II)	2020	ISSN:0019-5006
+109	Journal of Information and computational science	Fathima Parveen	Evaluation in the Process of Teaching and Learning-A Research	Volume 13, Issue 12	2020	ISSN:1548-7741
+110	IJMPERD	T.V.A.P Sastry	Impact Of The Permeable Wall Lining on The Peristaltic Flow Of Williamson Fluid In An Inclined Channl	Volume 10, Issue 3	2020	2249-6890
+111	Journal of the Maharaja Sayajirao University of Baroda	B. Sandhya Reddy	A Study of Behavioural Competencies of Banking Employees with Reference To Select Private Banks In Hyderabad	Volume 54	2020	0025-0422
+112	Sambodhi	G.Lavanya	An Impact of Covid-19 pandemic situation on private teachers-A study with special reference towards challenges on online classes	43/4 (VII)	2020	2249-6661
+113	Springer	Dr. S Padmaja	Sentiment Extraction from Bilingual Code Mixed Social Media Text	Volume 1079.	2020	978-981-
+15-1097-7
+114	JECA	Mr. Appireddy V. Nagireddy , Nellore Sudha and Kethineni Venkateswarlu	Analytical Procedure for Sentiment Analysis in Opinion Mining	Volum 10 Issue 2	2020	1934-7197
+115	PARISHODH	R V Gandhi	AI And ML Techniques for Detection of pandemics	Volume 9,Issue 3	2020	2347-6648(UGC)
+116	IJRTE	D. Sai Eshwari,Varsha Boreda	Key Management and Cryptography in Wireless Sensor Networks	Volume-8 Issue-5	2020	2277-3878
+117	JARDC	Dr.CSR Prabhu	Live Resource Estimation, Optimization and Allocation in the Fog Computing Environment for Migrated Container Services,	Volume 12,Issue 02	2020	DOI: 10.5373/
+JARDCS/V12I2/
+S20201213
+118	GIS	Dr.CSR Prabhu	Live Service Migration using Containers in Fog Computing Environment,	Volume 7,Issue 10	2020	1056-1065
+119	IJARET	Jyoshna B.and K. Subramanyam	Time conserving secured cloud data storage solution based on keccak and elliptic curve cryptography	Volume 10, Issue 5	2019	0976-6499
+120	IJRTE	Jyoshna B	Avant-garde: A Cryptographic Enciphering Method to Secure Data in Cloud	Volume-7, Issue-5S4	2019	2277-3878
+121	GJCST	Dr.Gorti V N K V Subbarao	Security solutions for IOT devices	Volume 19,Issue I	2019	0975-4172
+122	American Scientific Publishers	C.S.R. Prabhu	A Survey on Deep Learning Techniques for Prognosis and Diagnosis of Cancer from Microarray Gene Expression Data	Volume.9,Issue 5	2019	16CTN-8567-
+ICICC2019
+123	IJSRCSE	M.Shanker	Use Case: Smart Contract for Lease Agreements using Blockchain Technology	Volume.7, Issue.6	2019	2320-7639
+124	IJMIE	Dr. G. China Babu, M. Sumathi Rani	Impact of Internet of Things (IOT) in the Retail Sector:Opportunities, Challenges and Future Trends	Volume.9, Issue 5	2019	2249-0558
+125	Journal of Science , Technology and Development	K L S Sirisha	Web Services and Distributed Computing Technology for Service Oriented Architecture	Volume 8 Issue 12	2019	0950-0707
+126	Journal of Science , Technology and Development	K L S Sirisha	Web Service Test Case Reconfiguration Framework for Automatic Adaption to Changes	Volume 8 Issue 12	2019	0950-0707
+127	CONRACS19	M. Swetha	Crtiticality of Role of Optimizers in Machine Learning Techniques	Conference	2019	978-93-88
+808-31-6
+128	Traitment du Signal	Dr. Wajid & Dr.V.Sreenivasulu	Image Based Tumor Cells Identification Using Convolutional0Neural Networks and Auto Encoders	Volume 36, Issue 5	2019	0765-0019
+129	IEEE	Dr.CSR Prabhu	Survey on Service Migration, load optimization and Load Balancing in Fog Computing Environment	Conference	2019	978-1-
+5386-8075-9
+130	Springer	Dr. S Padmaja	Text Processing of Telugu-English Code Mixed Languages	Volume 3, pp 147-155	2019	ISBN 978-3-
+030-24321-0
+131	IJCSE	Dr. S Padmaja	Analyzing Sentiment and Determining Negation Scope in Political News	Volume.-7, Issue-10, Oct 2019	2019	E-ISSN:2347-2693
+132	Springer	Dr K Bhargavi	Early Detection of Brain Tumour and Classification of MRI Images Using Convolution Neural Networks	NA	2019	978-981-
+13-7082-3_49
+133	JECA	Mr. Sudhakar Nellore	Analytical Procedure for Sentiment Analysis in Opinion Mining	Volume II, Issue 10	2020	1934-7197
+134	Springer	Ms Nikitha	Sentiment Extraction from Bilingual Code Mixed Social Media Text	NA	2020	ISBN:978-981-
+15-1097-7,
+DOI: 10.1007/
+978-981-
+15-1097-7
+135	IJRASET	ThummanapallyManusha, BanuriPrabhavathi Devi, G. Hari Krishna,	Analysis of F-OFDM in 5G WirelessCommunications	Volume 7 Issue VIII	2019	2321-9653
+136	IJRASET	J.KamalVijetha, G Hari Krishna	Design and Simulation of Low Power 10T FullAdder using Cadence 16nM Technology,	Volume 7 Issue VII	2019	2321-9653
+137	International Journal and Magazine of Engineering	S. Ratna Kumar and B. Srinu	Analysis of PV-APF based Distribution unit for power quality control in grid under non-linear load effects	Volume 6, Issue 9	2019	2348-4845
+138	International Journal and Magazine of Engineering	B. Srinu, R. Sathish Kumar	Analysis of DFIG Fed WECS under Different Fault Conditions	Volume 6, Issue-6	2019	2348-4845
+139	International Journal of Advanced Trends in Computer Applications	Dr.Riyazuddin	Peristaltic Pumping of Fourth Grade fluid through porous medium in an inclined channel with variable viscosity under the influence of slip effects	Special Issue 1 (1)	2019	2395-3519
+140	Acta Ceincia Indica	Dr.M.Srinivas	An Empirical Approach to Solar Cell Modelling	Vol. XLIV P, No. 2, 3, 4, 43 (2018)	2019	0253-732X
+141	IJNLC	S Padmaja	Score-based Sentiment Analysis of Book Reviews in Hindi Language	Volume 7, Issue 5	2018	ISSN:2278-1307
+[ONLINE];2319-
+4111[PRINT]
+142	JETIR	Srinivas Mekala	Dimensionality Reduction in Natural Language Text document using PCA Techniques	Volume 5, Issue 12	2018	2349-5162
+143	Jour of Adv Research in Dynamical & Control Systems	B.Jyotsna	A Frame Work for Data Locking in Cloud	Volume 10, Special Issue 04	2018	-
+144	OIIRJ	R V Gandhi	Big Graph Data Management and Analytics	Volume 8, Issue 2	2018	2249-9598
+(UGC)
+145	IJSRCAMS	T Charan Singh,Challa Sundeep Babu	HANA : High Performance Analytical Appliance and Performance Evaluation in Bigdata Analytics	Volume 7, Issue 4	2018	2319-1953
+146	IJCS - Wiley Online Library	S V Vasantha	Invincible AODV to Detect Black hole and Gray hole attacks in Mobile Adhoc Networks	Volume 31, Issue 6	2018	1099-1131
+147	IJPAM	P. Pavankumar	CBIR: Classification based Association Rules and Approaches in Data Mining	Volume 119 Issue 16	2018	1311-8080
+148	IJRAR	P. Pavankumar	Itemset Generation in Trained Data Sets Using Classification Based Association Rule Mining	Volume 5, Issue 3	2018	2348-1269
+149	JETIR	P. Pavankumar	Text Mining Classification Approaches for Association Rule Mining Set Valued Attributes	Volume 5, Issue 9	2018	2349-5162
+150	IJSRCSAMS	P. Pavankumar	Combination of Classification and Association Rule Mining Approaches in Text Mining for Generating Model	Volume 7, Issue 6	2018	2319-1953
+151	IJCRT	Srikanth G	Design Of 0.6V Low Power High Gain Single Ended Two Stage CMOS Operational Amplifier	Volume 5, Issue.4	2018	2320-2882
+152	IJCRT	Srikanth G	Implementing Internet Of Things (IOT) Using Raspberry PI	Volume 5, Issue.4	2018	2320-2883
+153	JETIR	Mr. G. Venkateswarlu, Mr. Kesoju Sairam, Mr. V. Rajashekar Reddy	A Decision Making system Analysis in Artificial Intelligence	Volume 5 Issue 12	2018	2349-5162
+154	IJPAM	Kishore Babu Dasari	Distributed Denial Of Service Attacks, Tools And Defence Mechanisms	Volume 120 Issue 6.Page No:3423-3437	2018	1314-3395
+155	IJRECE	Rathan kumar Chennori	Detection of Review spam and Review Spammers group	Volume 6 Issue 4	2018	2348-2281
+156	IJET	B.Kiranmai	Comparative analysis ofvarious ensemble classifiersusing ensemble feature selection for detecting and preventing trespassers in hybrid cloud(PDECC)	Volume 7, Issue.4	2018	2933-2939
+157	IJR	T.V.Divya	Reliable Static Analysis Techniques to Detect Mobile Malicious Webpages	Volume 5, Issue 2	2018	2348-6848
+158	IJSRCSAMS	T.V.Divya	Enhance Deployment of Cloud Applications and Service Models	Volume 7, Issue 3	2018	2319 – 1953
+159	IJSART	T.V.Divya	Time Series Analysis Indexing Methods: Survey” in IJSART	Volume 4, Issue 1.	2018	2395-1052
+160	Springer	Dr. K. Udai Kumar	Graphical Structure of Bayesian Networks by Eliciting metal models of experts	Volume 77	2018	978-981-
+10-5544-7
+161	IEEE	Dr K Bhargavi	Classification to Predict the Level of Storm and Damages Using Support Multiclass Vector Machine	NA	2018	DOI:10.1109/
+ICINPRO43533.
+2018.9096705
+162	International Journal of Research in Advent Technology	Dr. S. Julian Savari Antony	Pectoral Muscle Identification and Detection of Cancer in Mammograms Using Unsupervised Learning Algorithms	Volume 6,Issue 7	2018	ISSN 2321-9637
+163	Rasayan J.Chem	S. Udaya Laxmi	Characterization OF Ba(NO3)2, KNO3 Pure and Distinct System	Vol. 11 | No. 4 |1624 - 1627	2018	0974-1496
+164	English Language Teachers' Association of India (ELT)	M.Sharada Mani	Connecting Learners with the Outside World	Page no:263-264	2018	ISBN :978-93-
+5291-505-7.
+165	CSI-SIGMOD_Visleshana	S Padmaja	Textual Analysis of Big Data with Object Knowledge Model: A Knowledge Representation framework	Volume 2 Issue 2	2018	-
+166	IJSART	Dr. G.Narender,P. Pavankumar	Data Aggregation / Clustering Algorithm Evolutions : A Review	Volume 4, Issue 2	2018	2395-1052
+167	IJSRCSAMS	M.Ratnakar babu	Color-Based Image Region Segmentation using Greedy Global Optimization Strategy	Volume 7, Issue 4	2018	2319–1953
+168	LCMS SPRINGER	DR .B.Kiranmai	An Innovative Approach To Detect Intruders Suing Bagging And Stacking	SPRINGER	2018	2933-2939
+169	JETIR	R.V.Gandhi	IOT for Agriculture	Volume 5, Issue 5	2018	2349-5162
+170	IJSART	T Spandana,P Pavankumar	A Novel Steganographical approach to Text Message Hiding using Break Security Method	Volume 3, Issue 10	2017	2395-1052
+171	IJOAASE	P Pavankumar	Text Mining using Clustering and Classifier Approach in Data Mining	Volume 6, Issue 12	2017	2320-6144
+172	IJSART	P Pavankumar	Contemplate of Feature Reduction using Non Parametric Statistics using Data Mining Algorithms	Volume 3, Issue 11	2017	2395-1052
+173	IEEE	M.Narsimlu	An Innovative Research on Augmented reality to Control Status of Physical Light using MAYA as part of IoT	Conference	2017	978-1-5386-
+0569-1$31.00
+174	IJCMS	G.Aparna	A Survey on Supervised Classification Techniques in Machine learning	Volume 6, Issue 11	2017	2347–8527
+175	EAI (European Alliance for Innovation)	CSR Prabhu	Overview – Fog Computing and Internet of Things”, Research Article in EAI (European Alliance for Innovation) Endorsed Transactions on Cloud Systems	Volume 3, Issue 10	2017	-
+176	IJSRCSEIT	K Anuradha	A Study on Efficiency of Data Mining Approaches to Online - Learning Methods	Volume 2,Issue 4	2017	2456-3307
+177	JATIT	Dr.M.A.Wajeed	Assessing Learning Paradigms in Text Classification	Volume 95, Issue.8	2017	1992-8645
+178	IJSART	T.Gayathri,Veeranjaneyulu Pagadal	Big data analysis in traffic analysis presiction system using volatality model	volume 3 Issue 10	2017	2395-1052
+179	IJESRT	Dr.G.Narender	Exploration of fault Tolerance strategies in dynamic cloud computing.	-	2017	2277-9655
+180	IJST	D. Sai Eshwari	Knowledge discovery in tweets for the prevention of inference attacks	Volume 10, Issue.34	2017	0974-5645
+181	IJST	D. Sai Eshwari	Improved attribute based encryption scheme over integrated data access control structures in cloud computing	Volume 10, Issue 34	2017	0974-5645
+182	IJST	D. Sai Eshwari	SSAAR: Enhanced spatial reusability for optimal path selection in wireless sensor networks	Volume 10, Issue 34	2017	0974-5645
+183	IJSETR	N Chander	Privacy Preserving Two Layer Encryption Delegated Access Control in Public Clouds	Volume.06,Issue 09	2017	2319-8885
+184	IJIT	ALK Bilahari , N Chander	The Potentiality of Artificial Intelligence in Cyber Security	Volume.05,Issue.11	2017	2321-8665
+185	2017 International Conference on Transforming Engineering Education (ICTEE)	Dr. Udai Kumar	Enhancing Engineering Education with Wikispaces	Conference	2017	978-1-
+5386-0824-1
+186	IJSART	G Rakesh Reddy	Secure and Optimized Cloud Storage with Efficient Search and User Revocation Features	2017	NA	2395-1052
+187	IJESRT	G Rakesh Reddy	Exploration of Fault Tolerance Strategies in Dynamic Cloud Computing	2017	NA	2277-9655
+188	IJLERA	G Rakesh Reddy	Life Time Change Dynamics of WSN In Spite of Energy Hole at Sink.	2017	Volume 02, Issue 09	2455-7137
+189	RI	Swarajya Laxmi	An Authentication of Significant Security for Accessing Password through Network System	2017	Volume 12, Issue 12	0973 -4562
+190	IJCRT	Banuri Prabhavathi Devi, Mannem Rajitha, Gada Ramya Krishna,	Low Power VLSI design of 4-Bit CEPAL adder using Cadence 0.18µM CMOS Full adder	Volume 6, Issue 1	2018	2320-2882
+191	IJCRT	S.Gangadhar, G.Hari Krishna, A.N.Sai Chakravarthy, YJVS.Ramakrishna Sharma, G.Srikanth	Design Of 0.6V Low Power High Gain Single Ended Two Stage CMOS Operational Amplifier.	Volume 6, Issue 1	2018	2320-2882
+192	jetir	K Rajesh Kumar, V Praveena, J Kamal Vijetha, G Harikrishna 5.Bhavani Kinnara,	Design of folded cascode operational amplifier using 1.8 micron CMOS Technology	Volume 5, Issue 1	2018	2349-5162
+193	IJSR-17	M. Asha Jyothi, Priyanka Saxena ,A.Ravindar	Receiving FM/AM Signals using Software Defined Radio and USRP,	NA	2018	0976-2876,
+2250-0138
+194	IJSR-17	A. Ravindar,P. Balakrishna, M. Asha Jyothi,	FPGA Implementaion And Design of Arithmetic Coder,	NA	2018	0976-2876,
+2250-0138
+195	IJSR-17	Priyanka saxena1, M. Asha Jyothi, P. Bala Krishna,	A design of low power adder operating on effective dynamic data ranges,	NA	2018	0976-2876,
+2250-0138
+196	IJSR-17	P. Bala Krishna1, A. Ravindar2, Priyanka Saxena3	A Low Noise Triple Phase Sleep Signal Slew Rate Modulation Used in MTCMOS Circuits, from	NA	2018	0976-2876,
+2250-0138
+197	IJCRT	M ManoherRao, Srikanth G, R Anil Kumar,	Implementing Internet of Things (IOT) using Raspberry pi	Volume 5, Issue 4	2017	2320-2882
+198	IJAREEIE	A.N.Sai Chakravarthy, K.Anil Kumar, K.Rajesh Kumar, S.Gangadhar	Advanced Design and Comparison of Multi-Channel UART. © 2017	Vol. 6, Issue 8	2017	2320 – 3765
+(Print)|2278
+–8875(Online)
+199	International Journal of Advanced Scientific and Technical Research	Dr. S. Julian Savari Antony,	Linear Discriminant Analysis Algorithm Using To Detect Mammogram Image Classification with Feature Selection Process	Volume 3, Issue 7	2017	2249-9954
+200	IJEDR	R Anil Kumar, KomiraYakaiah, Thummanapally Manusha	Design of low voltage low power high gain full swing operational amplifier	Volume 5, Issue 2	2017	2321-9939
+201	IJCRT	Kailashnath JK	Kannada Speaker Recognition using Mel Frequency Cepstral Coefficients (MFCC) and Artificial Neural Network (ANN)	Volume-6, Issue -1	2018	2320-2882
+202	International Journal of Dynamics of Fluids	T.V.A.P. Sastry & N.L. Bhikshu	Influence of Permeability lying along the wall on the Peristaltic Motion of Casson Fluid	Volume 13, Number 2	2017	ISSN 0973-1784
+203	Global Journal of Pure and Applied Mathematics	N. L. Bhikshu/T. V. A. P. Sastry,	Soret and Dufour effect on the Peristaltic Transport of Third Order Fluid in a Channel with Variable Viscosity	Volume 13, Number 9	2017	ISSN 0973-1768
+204	International Journal of Chemical Sciences	N.L. Bhikshu	Effects of Radiation and Chemical Reaction on MHD Flow Past an Oscillating Inclined Porous plate with variable Temperature and Mass Diffusion,	Volume 15, Issue 3	2017	0972-768x
+205	IJMMS	N.L. Bhikshu	Effects of Homogenous-Heterogenous reactions on Electrically Conducting Powellerying Fluid with variable Suction or Injection,	Volume 13, NO:59-72	2017	0973-3329
+206	Open Journal of Marine Science, Scientific Research journal.	S.Udayalaxmi	Importance of Aerosol Optical Depth in the Atmospheric Correction of Ocean Colour Remote Sensing Data,	Volume 7,	2017	2161-7392
+207	IJMTST	Samuel Cheppuri	Efficient Adjacent Neighbor Expansion Search Keyword	Volume 03, Special Issue 01	2017	2455-3778
+208	IJMTST	Samuel Cheppuri	Language Expert-Rendering Unicode Text on ASCII Editor for Indian Languages with Language Engine	Volume 03, Special Issue 01	2017	2455-3778
+209	IJSRD	T Spandana	Traffic De-Correlation Methods for Countering a World Eavesdropper in Wireless Sensor Networks	Volume 5, Issue 06	2017	2321-0613
+210	LCMS springer	B Kiranmai	An innovative approach of detecting and preventing intruders in cloud	Volume 7, Issue.5	2017	10.1007/978-
+981-10-2471
+-9_28
+211	IJETA	K L S Sirisha	Service Oriented Architecture for Web Service Based Applications	Volume 4, Issue.6	2017	2393-9516
+212	IJETA	K L S Sirisha	A Framework for Web Service Creation ,Consumption , Testing and Reconfiguration of Test Cases"	Volume 4, Issue.6	2017	2393-9516
+213	ijsrcsams	R V Gandhi	Graphical Analytics In Big Data:A Review On Gradoop	Volume 7, Issue 3	2017	2319 – 1953
+214	IJSRCSEIT	Banoth Anantharam	Security Issues in Various Cloud Computing : Solution and Occur-Rent Solutions	|Volume 1 , Issue 2	2016	2456-3307
+215	IJOAASE	P Pavankumar	Text Mining with gathered dataset metadata	Volume 5 Issue 11	2016	2320-6144
+216	IJRRCCE	P Pavankumar	A Review on Image Compression Techniques using K- Means and EM Algorithms	Volume-5, Issue 4	2016	2320-9801
+217	ICRIEAT	N Chander,ALK Bilahari,A Gnanesh	An Assessment on Designing a Structure for Finding and Capturing of Association Attacks in Cloud Environment	Conference	2016	978-1-
+5396-2645- 9
+218	IJSER	K L S Sirisha	Review of the Present State- of-the -Art of Dynamic Test	Volume 7, Issue 3	2016	2229-5518
+219	IJSER	K L S Sirisha	Reconfiguration of Composite Web Services"	Volume 7, Issue 3	2016	2229-5518
+220	IJRDO	Banoth. Anantharam	Outliers Miningfor Eject Theanomalies In Multi Dimensional Data Using Algorithm For Removing The Viscous Data In High Dimensional Data	Volume 1, Issue 8	2016	2456-1843
+221	IJSRCSEIT	K Anuradha	Mining the opinionative Web: Classification and Detection of aspect Contexts for Aspect primarily based Sentiment Analysis	Volume 2,Issue 3	2016	2456-3307
+222	IJCSME	Dr K Bhargavi	A Survey on Threshold Based Segmentation Technique in Image Processing	NA	2016	2394-1537
+223	Springer	Dr K Bhargavi	DNA classification using Soft Computing Techniques	NA	2016	0975-6299
+224	Springer	Dr K Bhargavi	Medical Image Classification Using Genetic Algorithm	NA	2016	DOI:10.17485/
+ijst/2016
+/v9i47/89343
+225	ijert	G Rakesh Reddy	Dynamic and Adaptive Routing Services for Data Integrity in Wireless Sensor Networks	Volume 4, Issue 4	2016	2348–8190
+226	ijeecs	Swarajya Laxmi	VMM based Secured Virtualization in Cloud-Computing	Volume 4, Issue 3	2016	NA
+227	ijbps	Dr K Bhargavi	Classification of DNA Barcodes Based on Image Processing Techniques: A Study	Volume 7, Issue 3	2016	NA
+228	indjst	Dr K Bhargavi	Classification of DNA Sequence Using Soft Computing Techniques: A Survey	Volume 9, Issue 47	2016	DOI: 10.17485
+/ijst/2016
+/v9i47/89343
+229	ijcsmc	G Rakesh Reddy	Attack Resilient Dynamic Key Management for Dynamic Wireless Sensor Networks	Volume 5, Issue 4	2016	NA
+230	Published of International Journal of Advancements in Research & Technology	Dr. S. Julian Savari Antony	Graph-Based Density Evaluation for Mammographic Image Classification Based On Intensity Values	Volume 6, Issue 3	2017	2278-7763
+231	Indian Academy of Sciences	YJVS Ramakrishna sharma	Magneticforce microscopy and simulation studies onCo50Fe50 elliptical nanomagnets	Volume 39 No 3	2016	NIL
+232	ICRIEAT	M. Navinkumar, T. Swetha, S. Karthikeyan	PCA and ICA model for improving retinal image classification in Diabetic Retinopathy	17(2): 93-98	2017	0976-2876
+(Print)|
+2250-0138
+(Online)
+233	IEEE	Dr. Hemalatha Rallapalli, Swapna Bandari, Viswanath Anudeep	Assistive Devices to Guide Differently Abled Children with Low Socio Economic Profile	-	2016	2325-9418
+234	International Journal, ActaCienciaIndica	Mohd Riyazuddin, M.V. Ramana Murthy, Y.V.K Ravi Kumar	Effects of Slip and Heat transfer on the Peristaltic Flow of Reactive Viscous Fluid with Temperature dependent viscosity	Vol. XLII M, No.1, 173 (2016)	2016	Not available
+235	International Journal of Optics, Hindawi	S.Udayalaxmi,	Corollaries of Point Spread Function with Assymetric Apodization,	Volume 2016	2016	
+236	IJIRCCE	P Pavankumar,T.Gayathri	Customer Reviews and Analysis using Opinion Mining Adaptive Algorithm	Volume 4, Issue 4	2016	2320-9801
+237	ICTACSE	D. Sai Eshwari	Survey paper on operating systems	no link	2016	-
+238	IJRDO	Banoth Anantharam	Methodical Data Sharing With Big Data By Using An Aggregatable Name-Based Routing Technique	Volume 1, Issue 8	2016	2456-1843
+239	(iCATccT). IEEE	Kiranmai, B., and A. Damodaram	Extenuate DDoS attacks in Cloud	Conference	2016	978-1-5090
+-2399-8/16
+240	International Journal of Advanced Research in Computer Science and Software Engineering	Shiva Jyothi	Multilingual Font Creation by Mapping Unicode to ASCII	Volume 5, Issue 9	2015	2277 128X
+241	IJSETR	G Venkateswarlu	Supporting Privacy Protection in Personalised Web Search	volume 4,issue.28	2015	2319-8885
+242	IEEE International Conference on Computational Intelligence and Computing Research	S.V. Vasantha	Bulwark AODV against Black hole and Gray hole attacks in MANET	Pg. 259-263	2015	978-1-4799
+-7849-6
+243	IJRIT	Banoth Anantharam	A Tree Regression-Base Approach Designed For Vm Power Metering In Cloud Computing	Volume 3 Issue 9	2015	2001-5569
+244	IJARCSMS	Akhila V	Study and Analysis of Big Data in Cloud Computing	Volume 3, Issue 6	2015	2321-7782
+245	IJCST	V.chandra sridevi, Ch.Sita Kameswari	Leakage-resilient Cryptosystem with efficient and flexible key delegation in Scalable Cloud Storage	Volume 6, Issue 1	2015	2229-4333
+246	International Journal of Engineering and Techniques	M,Shailaja and T.Jalaja	A Comparative Study on Operational Database, Data Warehouse and Hadoop File System	Volume I Issue 5	2015	2395-1303
+247	IJCSIT	Prathibha Lanka,Ch.Sita Kameswari	A Novel Cryptographic Approach for preventing attacks in a Network	Volume 9 Issue 9	2015	0975-9646
+248	IEEE	Dr. Udai Kumar	Using Scrum and Wikis to manage student major projects	Conference	2015	978-1-4673
+-6747-9
+249	International Journal, ActaCienciaIndica	Mohd Riyazuddin, M.V. Ramana Murthy, Y.V.K Ravi Kumar	Effect of the Velocity Second Slip Boundary Condition on the Peristaltic pumping of Couple-Stress Fluid Flow with Thermal Properties in an Asymmetric Channel	Vol. XLI M, No. 2, 131 (2015)	2015	0970-0455
+250	Second International Conference on Recent Trends in Science,	Mohd Riyazuddin	Effect of slip on the pumping of a non-Newtonian fluid with variable viscosity	NA	2015	NA
+
+Patents Filed by Faculty-
+2022-
+SNo	Patent Application No	Status of Patent (Published / Granted)	Inventor/s Name	Title of the Patent	Applicant/s Name	Patent Filed Date (DD/MM/YYYY)	Patent Published Date / Granted Date (DD/MM/YYYY)	Patent Publication Number / Patent Granted Number
+1	202241047499	Published	Ms Priyanka Koduru	A method and system for collaborative security key generation for AD-HOC internet of things(IOT) nodes	Priyanka Koduru	20/08/2022	26/08/2022	202241047499
+2	202241055438	Published	Dr. B. Kiranmai, Dr. B .Jyoshna	Designing a multi-trait speed breeding prediction system of oryza sativa using machine learning techniquies	Dr. B. Kiranmai,Dr .B .Jyoshna	27/09/2022	14/10/2022	202241055438
+3	202141024137	Published	Dr. S. Padmaja	Deep Learning Based Detection Of Abnormality Scenarios For Computer Vision Based HAR System	Dr. S. Padmaja	31/05/2021	15/10/2022	202141024137 A
+4	202241047499	Published	Ms. Priyanka Koduru	A method and system for collaborative security key generation for AD-HOC internet of things(IOT) nodes	Ms. Priyanka Koduru		16/10/2022	202241047499
+5	202241022606	Published	Dr. Endluri Venkata Naga Jyothi	An Artificial Intelligence Based Integrated IOT HealthCare System For Cancer And Method thereof	Dr. Endluri Venkata Naga Jyothi	17/04/2022	13/05/2022	202241022606
+6	202241006470	Published	Dr. Endluri Venkata Naga Jyothi	An Image Processing System For Image Modelling For 3D-Pictures And Video And Method thereof	Dr. Endluri Venkata Naga Jyothi	07/02/2022	11/02/2022	202241006470
+7	202141050901	Published	Dr K. Bhargavi	A Medical Image Processing System,Image Processing Method And Medical Image Processing Device	Dr K. Bhargavi	06/11/2021	03/12/2021	202141050901
+8	202141039083	Published	Dr K. Bhargavi	Fully-Automatic Brain Tumor Segmentation Using Deep Learning Method	Dr K. Bhargavi	28/08/2021	03/09/2021	202141039083
+9	202141043272	Published	Dr B. Kiranmai Dr Medikonda Swapna	A System And Method For Controlling Development Of IOT Devices Over Wireless Networks With An Adaptive Gateway	Dr B. Kiranmai Dr Medikonda Swapna	23/09/2021	05/11/2021	202141043272
+10	202241000098	Published	Mr R Venkateshware Gandhi	Speech Data protection methods for voice based social media platforms using machine learning	Mr R Venkateshware Gandhi	03/01/2022	21/01/2022	202241000098
+11	202221055170	Published	Mr R Venkateshware Gandhi	A Supervised Machine Learning Based system for reconstructing an image from tomographic data in deep learning based image processing and method thereof	Mr R Venkateshware Gandhi	26/09/2022	07/10/2022	202221055170
+12	202241021063	Published	Dr. RAJASEKARAN SUBRAMANIAN Dr. DEVIKA RUBI Dr. RAJASEKARAN	ARTIFICIAL INTELLIGENCE (AI) METHOD FOR THE IDENTIFICATION OF SENTINEL LYMPH NODE (SLN) METASTASES IN DIGITIZED BREAST CARCINOMA WHOLE SLIDE IMAGE (WSI)	Dr. RAJASEKARAN SUBRAMANIAN Dr. DEVIKA RUBI Dr. RAJASEKARAN	08/04/2022	13/05/2022	202241021063
+
+2021-
+
+SNo	Patent Application No	Status of Patent (Published / Granted)	Inventor/s Name	Title of the Patent	Applicant/s Name	Patent Filed Date (DD/MM/YYYY)	Patent Published Date / Granted Date (DD/MM/YYYY)	Patent Publication Number / Patent Granted Number
+1	2021100903	Published	Dr.S.Padmaja	Artificial Intelligence Based Smart Baggage Disinfecting System in Public Transportation	Dr.S.Padmaja	17/2/2021	25/06/2021	Journal No. 26/2021
+2	202141020723	Published	Dr.P.Pavankumar	A System for Resource Aggregation to the Cloud With Optimal Path Detection	Dr.P.Pavankumar	06/05/2021	14/5/2021	Journal no: 20/2021
+3	202041055150	Published	Dr.P.Pavankumar	System and the method for Software Quality prediction by Machine Learning	Dr.P.Pavankumar	18/12/2020	22/1/2021	Journal no: 04/2021
+4	202041055150	Published	Dr.G.Narender	System and the method for Software Quality prediction by Machine Learning	Dr.G.Narender, Boreda Varsha, A V Nagireddy, Arshiya Begum	18/12/2020	22/1/2021	Journal no: 04/2021
+5	202141027587	Published	T.V.Divya	Automatic Iintelligent Detection of Cancer Using Machine Learning	T.V.Divya, T Gayathri,	21/6/2021	07/09/2021	Journal no: 28/2021
+6	202141022214	Published	B.Madhurika	Machine Learning Based EEG Signal Processing for Smart Patient Monitoring System	B.Madhurika	18/5/2021	07/09/2021	Journal no: 24/2021
+7	202141043272	Published	Dr B.Kiranmai	A system and method for controlling Deployment of IOT devices over Wireless Networks with an adaptive Gateway	Dr B. Kiranmai	23/9/2021	NA	Journal no: 45/2021
+8	2020101968	Published	Dr B.Kiranmai	Low level Instrumentation layer for component level diagnosis of failures in Industrial IOT system	Dr B. Kiranmai	25/8/2020	01/10/2020	34/39
+9	202141034640	Published	Dr B.Kiranmai	Deep learning based intrusion detection system (DLIDS) FOR IOT Networks in smart cities	Dr B. Kiranmai	08/02/2021	NA	NA
+
+2020-
+
+SNo	Patent Application No	Status of Patent (Published / Granted)	Inventor/s Name	Title of the Patent	Applicant/s Name	Patent Filed Date (DD/MM/YYYY)	Patent Published Date / Granted Date (DD/MM/YYYY)	Patent Publication Number / Patent Granted Number
+1	202041004823	Published	Dr.P.Pavankumar	COMPUTING WIRELESS SENSOR NETWORKS WITH RECONFIGURABLE TECHNOLOGY	Dr.P.Pavankumar	4/2/2020	14/02/2020	Journal no: 07/2020
+ 
+Re-Imbursement form-
+Keshav Memorial Institute of Technology
+
+AY: 2020-2021
+
+Research Publication Charges Reimbursement Request Form
+
+Faculty Name
+Department
+Research
+Subject/Field
+Publication Title
+ISBN/DOI
+Journal Name
+Period of
+Publication
+Publication
+detail in the
+given format
+
+&lt;Authors Name&gt;. &lt;Publication Title&gt;. &lt;Journal Name/Details&gt;,
+&lt;Period of Publication, Vol#, Page#&gt;.
+
+Scopus/SCI/We
+b of
+Science/UGC
+listing identifier
+Amount Paid
+Date Submitted
+
+Approval by
+% of Amount Reimbursed
+Remarks
+Approved by R&amp;D Publication
+Committee with Date
+Approved by Director with Date
+
+Encl: 1. Payment Receipt
+2. Proof of UGC listing of Scopus/Web of Science/SCI/OpenAccess Journals (online
+printouts, should have date of access)
+3. First page of Publication
+
+Finance and Accounts Section
+
+Name of the Faculty:
+Department:
+Publication Title:
+Journal Name:
+Amount Reimbursed:
+
+Code of Ethics-
+Anti-Plagiarism Policy
+Plagiarism is the dishonest presentation of the work of others as if it were one’s own.
+
+Plagiarism violates the expectations of trust and honesty necessary for academic work in an ethical community, it is a serious offense. In addition, plagiarism undercuts the basic purposes of higher education by short-circuiting the processes of inquiry, reflection and communication that lead to learning.
+
+Plagiarism can take several forms, including but not limited to:
+Using the exact words of another writer in part of a paper without both citation and quotation marks (or block indentation in the case of longer quotations)
+
+Cutting and pasting material from Internet or other electronic resources without proper citation of sources
+
+Including the paraphrased or summarized idea of another writer without acknowledging its source
+
+Accepting excessive assistance from another person in writing a paper without informing readers of the nature and extent of that collaboration
+
+Submitting for credit a complete paper or portion of a paper written by another person, no matter whether the paper was purchased, shared freely, stolen, found or acquired by other means
+
+Submitting music, drawings, paintings, sculptures or photographs that copy or rely closely on the work of other artists, without explicitly citing the original source
+
+Writing a computer program that is the same or closely similar to existing sources
+
+credit for a project, multimedia presentation, poster or other assignment that draws dishonestly on the work of others
+
+Duplicate submission is also a violation of academic integrity, because every assignment presumes that new inquiry and effort will produce new learning, and submitting a paper already written for another occasion subverts this learning. Submitting the same original paper for credit in more than one class in the same semester, without the expressed permission of both instructors involved, is not acceptable. Using the same paper or closely similar material from one semester to fulfill a requirement in another semester is normally not allowed without specific permission from the instructor. If students receive the same or similar assignments in different courses, they should consult with the professor about alternate assignments.
+
+Recognizing that students may sometimes commit plagiarism unintentionally because they do not know the conventions of quotation, citation and acknowledgement, professors may deal with cases of plagiarism in different ways. When in the professor’s judgment the student intends to do honest work but doesn't yet understand the conventions of academic quotation and acknowledgment, the professor may require the student to rewrite the paper, may lower the grade on the paper or may fail the paper.
+
+Cases of plagiarism that result in a failing grade for an assignment or for a course must be reported to the Provost in order to prevent any individual from plagiarizing repeatedly and each time professing ignorance. If a student plagiarizes repeatedly, the Provost may apply additional penalties, including dismissal from the college.
+
+Research Workshops -
+Digital Pathology for Breast Cancer-
+The R&D Centre at Keshav Memorial Institute of Technology in conjunction with Tapadia Diagnostic Centre Pvt. Ltd and Department of Microbiology, KMICS, Hyderabad began a training workshop on Digital Pathology Annotations for Breast Cancer. The first session was held on 15 December 2020 at KMIT and was lead by Dr Rohit Tapadia (MBBS, MD, Onco Pathologist), Director of Tapadia Diagnostics Centre. This workshop was conducted as a part of the ongoing BIRAC project in R&D centre.
+
+DRDL-
+Keshav Memorial Institute of Technology is pleased to announce that they have opened Udaan, a new R&D Centre, in addition to Uttkarsh, the existing R&D centre. Both the centres are equipped with state-of-art machines, 24*7 powerful backup, air-conditioned and are WiFi enabled. As opposed to a standard inauguration, KMIT’s R&D department in conjunction with nVIDIA Centre of Excellence (CoE) and Teleparadigm Networks Ltd, Hyderabad opted to host the AI and CUDA Programming for Defence Applications training for Defence Scientists, a project approved by Defence Research & Development Laboratory (DRDL) on 4 January 2021.
+
+Biomedical Imaging-
+A series of webinars was conducted over a course of two days by Dr Devika Rubi and Dr Rajasekaran. The objective of the sessions was to introduce faculty members and students to Biomedical Imaging and the area of research contained within it. The webinar was conducted on 16th and 17th of June, 2020.
+
+Blockchain Technology-
+A series of webinars was conducted over a course of two days by Ms Sireesha Puppala. The objective of the sessions was to introduce faculty members and students to Blockchain Technology and the area of research contained within it. The webinar was conducted on 12th and 13th of June, 2020.
+
+Institution Innovation Council (IIC)-
+IIC Committee-
+74% of tech companies plan to recruit college graduates to meet the engineering and information technology needs of the organization. Tech companies continue to rely on universities to build most-sought-after skills and the fresh perspective they bring to the workforce.
+
+The IIC aims at transforming the traditional methods of campus recruitment and internship model to meet the talent needs and devise an approach that provides exposure to applying technology to real-life problems.
+
+Functions :
+
+Continuous education focusing on talent need.
+
+Long-term strategic alliance with focus on Non-linear, recursive engagement.
+
+Build talent to solve business problem.
+
+Develop a talent pipeline that can hit the ground running.
+
+Promote academic entrepreneurship.
+
+Be part of a “social-contract” for sustained employment generation.
+
+Enable national goals for digitization and digital governance.
+
+Deepen Emerging Tech capabilities.
+
+Move-up the value chain - cost play to innovation & investment centres.
+
+S No	Name of the Member	Department	Designation
+1	Dr. JVS Srinivas	Faculty	Vice President
+2	Ms. Ch. Sita Kameshwari	Faculty	Convenor
+3	Ms. G. Lavanya	Faculty	Social Media Coordinator
+4	Ms. Asha Sheldon	Faculty	IPR Activity and Start up Activity Coordinator
+5	Mr. Sudheer Reddy	Faculty	Internship Activity Coordinator
+6	Mr. Vinay Patankar	Faculty	Member
+7	Ms. M Shailaja	Faculty	Member
+8	Mr. Rakesh Reddy	Faculty	Member
+9	Mr. Rajendra Tapadia	Faculty	Incubation Centre
+10	Mr. V. Ramalingeswar	Expert	Bank
+11	Mr. C. Pavan Kumar	Expert	expert from nearby industry
+12	Ms. Priyanka Saxena	Expert	Member
+13	Dr. K. Shyamala	Expert	representative from nearby incubation centre
+
+IIC Events-
+S.No	Date(s)	Event/Workshop/Training	In collaboration with	Details
+1	From 03/29/2023 To 03/29/2023	Level 3 - Competition/Hacakthon : Entrepreneurship & Startup	IIC Calender Activity	a unique opportunity for higher institutional Students and Start-ups in India to submit their innova
+2	From 05-11-2023 To 05-11-2023	Level 1 - Expert Talk : IPR & Technology Transfer	MIC Driven	government agencies and ministries which will see more than 500 technology start-ups and innovations
+3	From 08/21/2023 To 08/21/2023	Level 2 - Seminar : Entrepreneurship & Startup	Celebration	focused on creating awareness on need of Entrepreneurs and importance of entrepreneurship in todayýýý
+4	From 04/26/2023 To 04/26/2023	Level 2 - Seminar : IPR & Technology Transfer	Celebration	creating awareness and understanding the important role that intellectual Property rights play in pr
+5	From 06/19/2023 To 06/19/2023	Level 2 - Seminar : Innovation & Design Thinking	IIC Calender Activity	to announce the launch of the KMTES Innovation Centre in collaboration with Telangana Hub (T-HUB) le
+6	From 08-05-2023 To 08-05-2023	Level 3 - Demo Day : Innovation & Design Thinking	IIC Calender Activity	showcasing talent in the realm of Python Programming,and other basic science subjects
+7	From 07/15/2023 To 07/15/2023	Level 1 - Expert Talk : Innovation & Design Thinking	Self Driven	to help you master the art of writing research papers and reports.
+8	From 07-01-2023 To 07/15/2023	Level 3 - Competition : Innovation & Design Thinking	Self Driven	to conduct competition amoung students to test their capability
+9	From 02/23/2023 To 06/24/2023	Level 2 - Exposure Visit : Innovation & Design Thinking	IIC Calender Activity	to create awareness among school children regarding AI and career guidance
+10	From 03-09-2023 To 03-09-2023	Level 2 - Competition : Innovation & Design Thinking	Celebration	Celebrating Womens day as a part of IIC Celebration Activity
+11	From 07/29/2023 To 07/29/2023	Level 2 - Workshop : IPR & Technology Transfer	IIC Calender Activity	- Giving broad idea about IPR and IT management for startup and its importance
+12	From 08-04-2023 To 08-04-2023	Level 2 - Seminar : IPR & Technology Transfer	Self Driven	discussed on unleashing Artificial creativity with ChatGPT - From Inception to innovation
+13	From 01-12-2023 To 01-12-2023	Level 1 - Expert Talk : Entrepreneurship & Startup	Celebration	encouraging students to think about developing innovative solutions .
+14	From 01/30/2023 To 01/30/2023	Level 1 - Expert Talk : Innovation & Design Thinking	MIC Driven	support from AICTE for Innovation andEnterprunership
+15	From 04/13/2023 To 04/13/2023	Level 1 - Exposure Visit : Entrepreneurship & Startup	IIC Calender Activity	students know things practically through interaction, working methods and employment practices
+16	From 02/28/2023 To 02/28/2023	Level 2 - Seminar : Innovation & Design Thinking	Celebration	commomerated in the honor of Sir CV Raman for his legacy who discovered Roman Effect
+17	From 02-08-2023 To 02-09-2023	Level 3 - Competition : Innovation & Design Thinking	IIC Calender Activity	to encourage students to comeout with new ideas
+18	From 02/24/2023 To 02/24/2023	Level 1 - Expert Talk : Innovation & Design Thinking	IIC Calender Activity	understanding Process of Innovation Development, Technology Readiness Level (TRL) Commercialization
+19	From 11-01-2022 To 11-07-2022	Level 2 - Workshop : Pre-Incubation & Incubation Management	IIC Calender Activity	major goal of this workshop is to assess students' comprehension levels
+20	From 11-11-2022 To 11-11-2022	Level 2 - Seminar : IPR & Technology Transfer	Celebration	Importance of Education
+21	From 10/15/2022 To 10/15/2022	Level 2 - Seminar : Innovation & Design Thinking	Celebration	create thoghts on innovation in students
+22	From 10-01-2022 To 10-01-2022	Level 1 - Expert Talk : IPR & Technology Transfer	MIC Driven	to create awareness in students regarding 5G services
+23	From 12-02-2022 To 12-02-2022	Level 2 - Workshop : Entrepreneurship & Startup	IIC Calender Activity	to motivate students to think towards entrepreneurship
+24	From 09/27/2022 To 09/27/2022	Level 2 - Workshop : Innovation & Design Thinking	IIC Calender Activity	to inculcate interpersonal skills and creative thinking among students
+25	From 09-02-2022 To 09-02-2022	Level 2 - Seminar : Innovation & Design Thinking	IIC Calender Activity	to motivate students towards innovations
+26	From 13-08-2022 To 31-08-2022	Level 4 : Innovation	MIC Driven	
+27	From 10-01-2022 To 10-01-2022	Level 2 - Seminar : Entrepreneurship & Startup	Celebration	to motivate students to show interest in startups
+28	1 Jan 2021 - 31 Dec 2021	Internship under the guidance of Dr K Anandha Narayan	DRDL	Collaborative research, training, and internship opportunities for selected students in the area of CFD.
+29	2020 - present	AI at the Edge	DRDO	GPU CUDA Programming and hands-on training with nVIDIA Jetson Nano Embedded hardware
+30	25 June 2020 - 25 September 2020	Crime Free Bharat	MP Police	Collaborative research and internship opportunities for selected students
+31	3/13/2020	Webinar	Novartis	Presentation given to Novartis on implementation of image detection for cancer diagnosis.
+32	3/15/2020	Lecture	Ginos	A guest lecture on SDN/NFV by Mr Saravanan Velrajan of Ginkos India
+33	2/5/2020	Project showcase and panel discussions	Verizon	A project showcase, interaction with students, and panel discussion with Verizon
+34	2/13/2020	Sampark	Verizon	Fireside chat with Verizon team and KMIT students on Cloud Computing
+35	2018 - present	Robotic Process Automation (RPA)	Virtusa	Collaborative training with the industry for customized workforce development
+36	2017 - present	Adobe analytics	Virtusa	Collaborative training with the industry for customized workforce development
+37	2016 - present	Data Science	Virtusa	Collaborative training with the industry for customized workforce development
+38	2016 - present	AEMS	Virtusa	Collaborative training with the industry for customized workforce development
+39	2014 - 2019	Employability & Skill Development Program (ESD)	Zensar	Collaborative training with the industry for customized workforce development
+40	2018 - 19	Open Stack	Persistent Systems	Collaborative training with the industry for customized workforce development
+41	2017 - 2019	Salesforce	Persistent Systems	Collaborative training with the industry for customized workforce development
+42	2017 - 2018	Training on Testing	Zensar	Collaborative training with the industry for customized workforce development
+43	2012 - 2017	Oracle Apps	Zensar	Collaborative training with the industry for customized workforce development
+44	2016 - 18	Salesforce	Zensar	Collaborative training with the industry for customized workforce development
+45	2016 - 17	DotNet	Inrythm Solutions	Collaborative training with the industry for customized workforce development
+
+21st Century Skills Workshop-
+About :
+
+21 Skills for 21st Century is KMIT's latest training program (conceptualised and managed by Shweta Paropkari) for it's Finishing School. The aim of the program is prepare students for a campus to corporate transition and prepare them for a global workplace. The 21 sessions listed cover skills needed to crack interviews and develop skill set required for the 21st Century workplace.
+
+The Training :
+
+The entire project (with the exception of the session on Cover Letters) was outsourced to Business Communication Facilitators' Association of India. They're a professional body of Business Communication and Soft Skills trainers and will be bringing in industry experts for each of the listed topic.
+
+Logistics :
+
+The training took place over a period of 8 weeks with the sessions being conducted on Fridays and Saturdays over Zoom. Studentswere required to register (first - come-first-serve basis) for the sessions and those who attended all 21 sessions will be awarded a certificate. The first session was held on 11th March 2022 and the last on 29 April 2022.
+
+Schedule :
+
+S.No	Topic	Trainer	Date
+1	Personal Brand as a Differentiator	Lalitha Murthy	11-Mar-22
+2	Resume Writing	Mushtakhusen S.M	12-Mar-22
+3	Presentation Skills	Lalitha Murthy	12-Mar-22
+4	eMail Etiquette	Jaysree Menon	17-Mar-22
+5	Active Listening	Dolon Gupta	24-Mar-22
+6	Effective Meetings	Jaysree Menon	25-Mar-22
+7	Collaborative Skills	Revathi Vishwanathan	25-Mar-22
+8	Power Dressing	Jaicy	7-Apr-22
+9	Interview Etiquette	Alaknanda Sen	8-Apr-22
+10	Answering Interview Questions	Triparni Biswas	9-Apr-22
+11	Cross Cultural Communication	Yulia Shtaltovna	9-Apr-22
+12	Critical Thinking	Ishita Ray	15-Apr-22
+13	Emotional Intelligence	Sulagna Das	15-Apr-22
+14	Negotiation	Dr Ritu Pareek	16-Apr-22
+15	Creative Thinking	Sujata Banarjee	16-Apr-22
+16	Virtual Presence	Mushtakhusen S.M	22-Apr-22
+17	Problem Solving	Ishita Ray	22-Apr-22
+18	People Management	Archana Parmar	23-Apr-22
+19	Digital Literacy	Dr Manisha Anand Patil	23-Apr-22
+20	Information Literacy	Dolon Gupta	29-Apr-22
+21	Writing Effective Cover Letters in emails	Shweta Paropkari (KMIT)	29-Apr-22
+
+GSOC-
+Google Summer of Code, more popularly known as GSoC, is a 10-week internship programme wherein students work on a programming project with a participating oraganziation under the guidance of an assigned mentor. This is a paying internship. For more information on GSoC.
+Google Summer of Code is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.
+
+Below is the list of KMIT students who were selected and participated in GSoC.
+
+S.No	Student Name	Organization	Project Name	Participation Year
+1	Pavan Bellam	Department of Biomedical Informatics, Emory University	Workflow module for Niffler Framework	2022
+2	Thanda Mahender Goud	SCoRe Lab	CodeLabz - FrontEnd, News Feed, Profiles, Organisation, Profiles	2022
+3	P Sai Varshith	caMicroscope	Integrate an Optical Microscope with a Camera and Motorized Stage - Collaboration with FDA	2021
+4	Srinivas Yadav	STE||AR Group	Add vectorization to par_unseq Implementations of Parallel Algorithms	2021
+5	Akash Konda	Joplin	Real-Time Collaboration on a Note	2021
+6	Nishchal Singi	Department of Biomedical Informatics (BMI), Emory University School of Medicine	A Frontend for Niffler DICOM Framework for Machine Learning Pipelines and Processing Workflows	2021
+7	Sai Sandeep Mutyala	OpenMRS	ATLAS	2019
+8	Darjilla Haripriya Reddy	OpenMRS	Condition List	2019
+9	Shekar	OpenMRS	Atlas 3.0	2016
+10	Vishnu	OpenMRS	OWA App Store	2016
+11	Medha	Systers	Mobile App Control Center	2016
+12	Akansha Bodhankar	Systers	PCSA Web App	2016
+13	P Tharunya	OpenMRS	Module for Legacy UI	2015
+14	Sandeep Raparthi	OpenMRS	Add Support for Open Web Apps	2015
+15	Sharon Varghese	OpenMRS	Cohort Module	2015
+16	Aniketh Katakam	OpenMRS	OpenMRS Rega DB Integration	2014
+17	Vaibhav Agarwal	OpenMRS	CDA Generator	2014
+18	Sara Fatima	OpenMRS	IHE Interoperability- Patient Administration Management	2014
+19	Rekha Seethamaraju	Beagle Board	PyBBIO Library Development	2014
+20	Shruthi Reddy	OpenMRS	Wikipathways	2013
+21	Hemanth Devrapalli	OpenMRS	Raxa UI	2013
+22	Gouthami PIngali	OpenMRS	Patient Summary Import and Export	2012
+23	Sreya Janaswamy	OpenMRS	Personal Health Record Module	2012
+24	Pushkar Ravipati	OpenMRS	Anatomical Drawing	2012
+25	Maurya	OpenMRS	OpenMRS-DHIS2-SDMX-HD Integration	2012
+26	Vishnu Vardhan	MIFOS	Front End Prototype	2011
+27	Haripriya K	MIFOS	Front End Prototype	2011
+28	Suneeth Reddy	OpenMRS	Enhancing the Patient De-duplication Module	2010
+29	Sai Manohar	OpenMRS	Genome Data Storage and Drug Resistance Prediction	2010
+30	Goutham vasireddy	OpenMRS	Maven Archtype	2010
+31	Harshini Gudiwada	OpenMRS	Role based homepage	2009
+32	Amogha Gundavaram	OpenMRS	Patient deduplication	2009
+
+UTTKARSH
+UDAAN
